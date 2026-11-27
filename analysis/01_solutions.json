@@ -1,0 +1,513 @@
+{
+  "1_query": [
+    {
+      "id": "LOG-001",
+      "chunk_id": "LOG-001:0",
+      "text": "record_id: LOG-001\nshipment_id: SHP-1001\ntitle: Ocean freight rollover at origin\ndescription: Container booked for sailing OCN-71 was rolled after the terminal cutoff. Export documentation was approved but the truck entered the port after gate closure. Two pallets of pump assemblies missed the original vessel.\nroot_cause: Late gate-in and insufficient cutoff buffer.\nresolution: Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning.\nverification: Carrier booking confirmation and terminal gate receipt matched the revised departure.\ncategory: Transport\npriority: High\nhub: Singapore\nsupplier: Meridian",
+      "category": "Transport",
+      "priority": "High",
+      "hub": "Singapore",
+      "score": 0.2845986188988964
+    },
+    {
+      "id": "LOG-008",
+      "chunk_id": "LOG-008:0",
+      "text": "record_id: LOG-008\nshipment_id: SHP-1008\ntitle: Late truck arrival at distribution hub\ndescription: A scheduled inbound truck missed its 08:00 appointment by three hours, creating a dock queue. Dispatch had not factored congestion around the city bypass.\nroot_cause: Inaccurate travel-time estimate and missing milestone alert.\nresolution: Add route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips.\nverification: Appointment and actual arrival timestamps were reconciled.\ncategory: Transport\npriority: High\nhub: Pune\nsupplier: Northstar",
+      "category": "Transport",
+      "priority": "High",
+      "hub": "Pune",
+      "score": 0.026875052442563836
+    }
+  ],
+  "2_k": {
+    "1": [
+      {
+        "id": "LOG-001",
+        "chunk_id": "LOG-001:0",
+        "text": "record_id: LOG-001\nshipment_id: SHP-1001\ntitle: Ocean freight rollover at origin\ndescription: Container booked for sailing OCN-71 was rolled after the terminal cutoff. Export documentation was approved but the truck entered the port after gate closure. Two pallets of pump assemblies missed the original vessel.\nroot_cause: Late gate-in and insufficient cutoff buffer.\nresolution: Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning.\nverification: Carrier booking confirmation and terminal gate receipt matched the revised departure.\ncategory: Transport\npriority: High\nhub: Singapore\nsupplier: Meridian",
+        "category": "Transport",
+        "priority": "High",
+        "hub": "Singapore",
+        "score": 0.2845986188988964
+      }
+    ],
+    "3": [
+      {
+        "id": "LOG-001",
+        "chunk_id": "LOG-001:0",
+        "text": "record_id: LOG-001\nshipment_id: SHP-1001\ntitle: Ocean freight rollover at origin\ndescription: Container booked for sailing OCN-71 was rolled after the terminal cutoff. Export documentation was approved but the truck entered the port after gate closure. Two pallets of pump assemblies missed the original vessel.\nroot_cause: Late gate-in and insufficient cutoff buffer.\nresolution: Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning.\nverification: Carrier booking confirmation and terminal gate receipt matched the revised departure.\ncategory: Transport\npriority: High\nhub: Singapore\nsupplier: Meridian",
+        "category": "Transport",
+        "priority": "High",
+        "hub": "Singapore",
+        "score": 0.2845986188988964
+      },
+      {
+        "id": "LOG-008",
+        "chunk_id": "LOG-008:0",
+        "text": "record_id: LOG-008\nshipment_id: SHP-1008\ntitle: Late truck arrival at distribution hub\ndescription: A scheduled inbound truck missed its 08:00 appointment by three hours, creating a dock queue. Dispatch had not factored congestion around the city bypass.\nroot_cause: Inaccurate travel-time estimate and missing milestone alert.\nresolution: Add route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips.\nverification: Appointment and actual arrival timestamps were reconciled.\ncategory: Transport\npriority: High\nhub: Pune\nsupplier: Northstar",
+        "category": "Transport",
+        "priority": "High",
+        "hub": "Pune",
+        "score": 0.026875052442563836
+      }
+    ],
+    "5": [
+      {
+        "id": "LOG-001",
+        "chunk_id": "LOG-001:0",
+        "text": "record_id: LOG-001\nshipment_id: SHP-1001\ntitle: Ocean freight rollover at origin\ndescription: Container booked for sailing OCN-71 was rolled after the terminal cutoff. Export documentation was approved but the truck entered the port after gate closure. Two pallets of pump assemblies missed the original vessel.\nroot_cause: Late gate-in and insufficient cutoff buffer.\nresolution: Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning.\nverification: Carrier booking confirmation and terminal gate receipt matched the revised departure.\ncategory: Transport\npriority: High\nhub: Singapore\nsupplier: Meridian",
+        "category": "Transport",
+        "priority": "High",
+        "hub": "Singapore",
+        "score": 0.2845986188988964
+      },
+      {
+        "id": "LOG-008",
+        "chunk_id": "LOG-008:0",
+        "text": "record_id: LOG-008\nshipment_id: SHP-1008\ntitle: Late truck arrival at distribution hub\ndescription: A scheduled inbound truck missed its 08:00 appointment by three hours, creating a dock queue. Dispatch had not factored congestion around the city bypass.\nroot_cause: Inaccurate travel-time estimate and missing milestone alert.\nresolution: Add route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips.\nverification: Appointment and actual arrival timestamps were reconciled.\ncategory: Transport\npriority: High\nhub: Pune\nsupplier: Northstar",
+        "category": "Transport",
+        "priority": "High",
+        "hub": "Pune",
+        "score": 0.026875052442563836
+      }
+    ]
+  },
+  "3_threshold": [
+    {
+      "id": "LOG-001",
+      "chunk_id": "LOG-001:0",
+      "text": "record_id: LOG-001\nshipment_id: SHP-1001\ntitle: Ocean freight rollover at origin\ndescription: Container booked for sailing OCN-71 was rolled after the terminal cutoff. Export documentation was approved but the truck entered the port after gate closure. Two pallets of pump assemblies missed the original vessel.\nroot_cause: Late gate-in and insufficient cutoff buffer.\nresolution: Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning.\nverification: Carrier booking confirmation and terminal gate receipt matched the revised departure.\ncategory: Transport\npriority: High\nhub: Singapore\nsupplier: Meridian",
+      "category": "Transport",
+      "priority": "High",
+      "hub": "Singapore",
+      "score": 0.2845986188988964
+    }
+  ],
+  "4_compare": [
+    [
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.9999999999999998
+    ]
+  ],
+  "5_semantic": [
+    {
+      "id": "LOG-001",
+      "chunk_id": "LOG-001:0",
+      "text": "record_id: LOG-001\nshipment_id: SHP-1001\ntitle: Ocean freight rollover at origin\ndescription: Container booked for sailing OCN-71 was rolled after the terminal cutoff. Export documentation was approved but the truck entered the port after gate closure. Two pallets of pump assemblies missed the original vessel.\nroot_cause: Late gate-in and insufficient cutoff buffer.\nresolution: Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning.\nverification: Carrier booking confirmation and terminal gate receipt matched the revised departure.\ncategory: Transport\npriority: High\nhub: Singapore\nsupplier: Meridian",
+      "category": "Transport",
+      "priority": "High",
+      "hub": "Singapore",
+      "score": 0.9838634786238575
+    },
+    {
+      "id": "LOG-014",
+      "chunk_id": "LOG-014:0",
+      "text": "record_id: LOG-014\nshipment_id: SHP-1014\ntitle: Ocean carrier ETA unreliable after transshipment\ndescription: Container tracking showed three conflicting estimated arrival times after a hub transfer. The last carrier message was two days old.\nroot_cause: Stale carrier milestone feed and unconfirmed transshipment departure.\nresolution: Verify departure with the carrier; publish a timestamped ETA range and notify downstream appointment owners.\nverification: Carrier supplied a fresh departure event and revised arrival window.\ncategory: Transport\npriority: Medium\nhub: Rotterdam\nsupplier: Meridian",
+      "category": "Transport",
+      "priority": "Medium",
+      "hub": "Rotterdam",
+      "score": 0.6992688304836724
+    },
+    {
+      "id": "LOG-008",
+      "chunk_id": "LOG-008:0",
+      "text": "record_id: LOG-008\nshipment_id: SHP-1008\ntitle: Late truck arrival at distribution hub\ndescription: A scheduled inbound truck missed its 08:00 appointment by three hours, creating a dock queue. Dispatch had not factored congestion around the city bypass.\nroot_cause: Inaccurate travel-time estimate and missing milestone alert.\nresolution: Add route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips.\nverification: Appointment and actual arrival timestamps were reconciled.\ncategory: Transport\npriority: High\nhub: Pune\nsupplier: Northstar",
+      "category": "Transport",
+      "priority": "High",
+      "hub": "Pune",
+      "score": 0.386748657892254
+    }
+  ],
+  "6_filter": [
+    {
+      "id": "LOG-001",
+      "chunk_id": "LOG-001:0",
+      "text": "record_id: LOG-001\nshipment_id: SHP-1001\ntitle: Ocean freight rollover at origin\ndescription: Container booked for sailing OCN-71 was rolled after the terminal cutoff. Export documentation was approved but the truck entered the port after gate closure. Two pallets of pump assemblies missed the original vessel.\nroot_cause: Late gate-in and insufficient cutoff buffer.\nresolution: Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning.\nverification: Carrier booking confirmation and terminal gate receipt matched the revised departure.\ncategory: Transport\npriority: High\nhub: Singapore\nsupplier: Meridian",
+      "category": "Transport",
+      "priority": "High",
+      "hub": "Singapore",
+      "score": 0.04397675477833296
+    },
+    {
+      "id": "LOG-014",
+      "chunk_id": "LOG-014:0",
+      "text": "record_id: LOG-014\nshipment_id: SHP-1014\ntitle: Ocean carrier ETA unreliable after transshipment\ndescription: Container tracking showed three conflicting estimated arrival times after a hub transfer. The last carrier message was two days old.\nroot_cause: Stale carrier milestone feed and unconfirmed transshipment departure.\nresolution: Verify departure with the carrier; publish a timestamped ETA range and notify downstream appointment owners.\nverification: Carrier supplied a fresh departure event and revised arrival window.\ncategory: Transport\npriority: Medium\nhub: Rotterdam\nsupplier: Meridian",
+      "category": "Transport",
+      "priority": "Medium",
+      "hub": "Rotterdam",
+      "score": 0.028714988365953365
+    },
+    {
+      "id": "LOG-020",
+      "chunk_id": "LOG-020:0",
+      "text": "record_id: LOG-020\nshipment_id: SHP-1020\ntitle: Last-mile delivery proof not uploaded\ndescription: Carrier marked delivery complete but the signed proof of delivery was absent. Receiving confirmation remained open and the order could not be reconciled.\nroot_cause: Mobile proof upload failed during poor connectivity.\nresolution: Obtain signed proof of delivery; reconcile receiving confirmation and enable retry with duplicate protection.\nverification: Signed proof and receipt matched the delivery identifier.\ncategory: Transport\npriority: Medium\nhub: Singapore\nsupplier: Aster",
+      "category": "Transport",
+      "priority": "Medium",
+      "hub": "Singapore",
+      "score": 0.028254672586283072
+    },
+    {
+      "id": "LOG-008",
+      "chunk_id": "LOG-008:0",
+      "text": "record_id: LOG-008\nshipment_id: SHP-1008\ntitle: Late truck arrival at distribution hub\ndescription: A scheduled inbound truck missed its 08:00 appointment by three hours, creating a dock queue. Dispatch had not factored congestion around the city bypass.\nroot_cause: Inaccurate travel-time estimate and missing milestone alert.\nresolution: Add route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips.\nverification: Appointment and actual arrival timestamps were reconciled.\ncategory: Transport\npriority: High\nhub: Pune\nsupplier: Northstar",
+      "category": "Transport",
+      "priority": "High",
+      "hub": "Pune",
+      "score": 0.026742272079327375
+    }
+  ],
+  "7_batch_and_bonus_heatmap": {
+    "records": 20,
+    "shape": [
+      20,
+      1805
+    ],
+    "latent_dimensions": 12,
+    "examples": [
+      {
+        "query": "What should planning do when a container misses its ocean vessel cutoff?",
+        "sparse": [
+          {
+            "id": "LOG-001",
+            "chunk_id": "LOG-001:0",
+            "text": "record_id: LOG-001\nshipment_id: SHP-1001\ntitle: Ocean freight rollover at origin\ndescription: Container booked for sailing OCN-71 was rolled after the terminal cutoff. Export documentation was approved but the truck entered the port after gate closure. Two pallets of pump assemblies missed the original vessel.\nroot_cause: Late gate-in and insufficient cutoff buffer.\nresolution: Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning.\nverification: Carrier booking confirmation and terminal gate receipt matched the revised departure.\ncategory: Transport\npriority: High\nhub: Singapore\nsupplier: Meridian",
+            "category": "Transport",
+            "priority": "High",
+            "hub": "Singapore",
+            "score": 0.23980594213602013
+          },
+          {
+            "id": "LOG-008",
+            "chunk_id": "LOG-008:0",
+            "text": "record_id: LOG-008\nshipment_id: SHP-1008\ntitle: Late truck arrival at distribution hub\ndescription: A scheduled inbound truck missed its 08:00 appointment by three hours, creating a dock queue. Dispatch had not factored congestion around the city bypass.\nroot_cause: Inaccurate travel-time estimate and missing milestone alert.\nresolution: Add route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips.\nverification: Appointment and actual arrival timestamps were reconciled.\ncategory: Transport\npriority: High\nhub: Pune\nsupplier: Northstar",
+            "category": "Transport",
+            "priority": "High",
+            "hub": "Pune",
+            "score": 0.053855396945385464
+          },
+          {
+            "id": "LOG-004",
+            "chunk_id": "LOG-004:0",
+            "text": "record_id: LOG-004\nshipment_id: SHP-1004\ntitle: Supplier delivery misses due to capacity\ndescription: A fastener supplier delivered 600 of 1,000 units against the weekly commitment. Production planning flagged a shortage for next week. Capacity report showed a press was unavailable.\nroot_cause: Single press failure and no alternate approved capacity.\nresolution: Agree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly.\nverification: Supplier confirmed a dated recovery schedule and alternative sourcing entered qualification.\ncategory: Supplier\npriority: High\nhub: Pune\nsupplier: Meridian",
+            "category": "Supplier",
+            "priority": "High",
+            "hub": "Pune",
+            "score": 0.0472593814858473
+          },
+          {
+            "id": "LOG-014",
+            "chunk_id": "LOG-014:0",
+            "text": "record_id: LOG-014\nshipment_id: SHP-1014\ntitle: Ocean carrier ETA unreliable after transshipment\ndescription: Container tracking showed three conflicting estimated arrival times after a hub transfer. The last carrier message was two days old.\nroot_cause: Stale carrier milestone feed and unconfirmed transshipment departure.\nresolution: Verify departure with the carrier; publish a timestamped ETA range and notify downstream appointment owners.\nverification: Carrier supplied a fresh departure event and revised arrival window.\ncategory: Transport\npriority: Medium\nhub: Rotterdam\nsupplier: Meridian",
+            "category": "Transport",
+            "priority": "Medium",
+            "hub": "Rotterdam",
+            "score": 0.045729524581988874
+          },
+          {
+            "id": "LOG-002",
+            "chunk_id": "LOG-002:0",
+            "text": "record_id: LOG-002\nshipment_id: SHP-1002\ntitle: Chilled shipment temperature excursion\ndescription: A refrigerated container carrying temperature-sensitive food recorded 9 C for 48 minutes above its specified 2–8 C transport band. The door sensor showed a prolonged opening during transfer.\nroot_cause: Unpowered transfer and open door during cross-dock handling.\nresolution: Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff.\nverification: Quality disposition was recorded and subsequent logger trace remained within the shipment specification.\ncategory: Cold Chain\npriority: Critical\nhub: Rotterdam\nsupplier: Northstar",
+            "category": "Cold Chain",
+            "priority": "Critical",
+            "hub": "Rotterdam",
+            "score": 0.040589978045085476
+          }
+        ],
+        "latent": [
+          {
+            "id": "LOG-001",
+            "chunk_id": "LOG-001:0",
+            "text": "record_id: LOG-001\nshipment_id: SHP-1001\ntitle: Ocean freight rollover at origin\ndescription: Container booked for sailing OCN-71 was rolled after the terminal cutoff. Export documentation was approved but the truck entered the port after gate closure. Two pallets of pump assemblies missed the original vessel.\nroot_cause: Late gate-in and insufficient cutoff buffer.\nresolution: Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning.\nverification: Carrier booking confirmation and terminal gate receipt matched the revised departure.\ncategory: Transport\npriority: High\nhub: Singapore\nsupplier: Meridian",
+            "category": "Transport",
+            "priority": "High",
+            "hub": "Singapore",
+            "score": 0.9721246099404637
+          },
+          {
+            "id": "LOG-014",
+            "chunk_id": "LOG-014:0",
+            "text": "record_id: LOG-014\nshipment_id: SHP-1014\ntitle: Ocean carrier ETA unreliable after transshipment\ndescription: Container tracking showed three conflicting estimated arrival times after a hub transfer. The last carrier message was two days old.\nroot_cause: Stale carrier milestone feed and unconfirmed transshipment departure.\nresolution: Verify departure with the carrier; publish a timestamped ETA range and notify downstream appointment owners.\nverification: Carrier supplied a fresh departure event and revised arrival window.\ncategory: Transport\npriority: Medium\nhub: Rotterdam\nsupplier: Meridian",
+            "category": "Transport",
+            "priority": "Medium",
+            "hub": "Rotterdam",
+            "score": 0.7785809621564196
+          },
+          {
+            "id": "LOG-008",
+            "chunk_id": "LOG-008:0",
+            "text": "record_id: LOG-008\nshipment_id: SHP-1008\ntitle: Late truck arrival at distribution hub\ndescription: A scheduled inbound truck missed its 08:00 appointment by three hours, creating a dock queue. Dispatch had not factored congestion around the city bypass.\nroot_cause: Inaccurate travel-time estimate and missing milestone alert.\nresolution: Add route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips.\nverification: Appointment and actual arrival timestamps were reconciled.\ncategory: Transport\npriority: High\nhub: Pune\nsupplier: Northstar",
+            "category": "Transport",
+            "priority": "High",
+            "hub": "Pune",
+            "score": 0.39509235708675144
+          },
+          {
+            "id": "LOG-004",
+            "chunk_id": "LOG-004:0",
+            "text": "record_id: LOG-004\nshipment_id: SHP-1004\ntitle: Supplier delivery misses due to capacity\ndescription: A fastener supplier delivered 600 of 1,000 units against the weekly commitment. Production planning flagged a shortage for next week. Capacity report showed a press was unavailable.\nroot_cause: Single press failure and no alternate approved capacity.\nresolution: Agree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly.\nverification: Supplier confirmed a dated recovery schedule and alternative sourcing entered qualification.\ncategory: Supplier\npriority: High\nhub: Pune\nsupplier: Meridian",
+            "category": "Supplier",
+            "priority": "High",
+            "hub": "Pune",
+            "score": 0.2985972097777096
+          },
+          {
+            "id": "LOG-011",
+            "chunk_id": "LOG-011:0",
+            "text": "record_id: LOG-011\nshipment_id: SHP-1011\ntitle: Reefer power disconnected during dwell\ndescription: A cold-room staging alert showed a refrigerated trailer was unplugged for 25 minutes. Ambient temperature was high and the shipment remained sealed.\nroot_cause: No ownership assigned to power connection during shift change.\nresolution: Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist.\nverification: Power and logger records were reviewed by quality.\ncategory: Cold Chain\npriority: Critical\nhub: Singapore\nsupplier: Aster",
+            "category": "Cold Chain",
+            "priority": "Critical",
+            "hub": "Singapore",
+            "score": 0.16195446631868127
+          }
+        ]
+      },
+      {
+        "query": "A ship missed the gate deadline",
+        "sparse": [
+          {
+            "id": "LOG-001",
+            "chunk_id": "LOG-001:0",
+            "text": "record_id: LOG-001\nshipment_id: SHP-1001\ntitle: Ocean freight rollover at origin\ndescription: Container booked for sailing OCN-71 was rolled after the terminal cutoff. Export documentation was approved but the truck entered the port after gate closure. Two pallets of pump assemblies missed the original vessel.\nroot_cause: Late gate-in and insufficient cutoff buffer.\nresolution: Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning.\nverification: Carrier booking confirmation and terminal gate receipt matched the revised departure.\ncategory: Transport\npriority: High\nhub: Singapore\nsupplier: Meridian",
+            "category": "Transport",
+            "priority": "High",
+            "hub": "Singapore",
+            "score": 0.2065295851142007
+          },
+          {
+            "id": "LOG-008",
+            "chunk_id": "LOG-008:0",
+            "text": "record_id: LOG-008\nshipment_id: SHP-1008\ntitle: Late truck arrival at distribution hub\ndescription: A scheduled inbound truck missed its 08:00 appointment by three hours, creating a dock queue. Dispatch had not factored congestion around the city bypass.\nroot_cause: Inaccurate travel-time estimate and missing milestone alert.\nresolution: Add route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips.\nverification: Appointment and actual arrival timestamps were reconciled.\ncategory: Transport\npriority: High\nhub: Pune\nsupplier: Northstar",
+            "category": "Transport",
+            "priority": "High",
+            "hub": "Pune",
+            "score": 0.05201163977001633
+          }
+        ],
+        "latent": [
+          {
+            "id": "LOG-001",
+            "chunk_id": "LOG-001:0",
+            "text": "record_id: LOG-001\nshipment_id: SHP-1001\ntitle: Ocean freight rollover at origin\ndescription: Container booked for sailing OCN-71 was rolled after the terminal cutoff. Export documentation was approved but the truck entered the port after gate closure. Two pallets of pump assemblies missed the original vessel.\nroot_cause: Late gate-in and insufficient cutoff buffer.\nresolution: Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning.\nverification: Carrier booking confirmation and terminal gate receipt matched the revised departure.\ncategory: Transport\npriority: High\nhub: Singapore\nsupplier: Meridian",
+            "category": "Transport",
+            "priority": "High",
+            "hub": "Singapore",
+            "score": 0.9715139225389833
+          },
+          {
+            "id": "LOG-014",
+            "chunk_id": "LOG-014:0",
+            "text": "record_id: LOG-014\nshipment_id: SHP-1014\ntitle: Ocean carrier ETA unreliable after transshipment\ndescription: Container tracking showed three conflicting estimated arrival times after a hub transfer. The last carrier message was two days old.\nroot_cause: Stale carrier milestone feed and unconfirmed transshipment departure.\nresolution: Verify departure with the carrier; publish a timestamped ETA range and notify downstream appointment owners.\nverification: Carrier supplied a fresh departure event and revised arrival window.\ncategory: Transport\npriority: Medium\nhub: Rotterdam\nsupplier: Meridian",
+            "category": "Transport",
+            "priority": "Medium",
+            "hub": "Rotterdam",
+            "score": 0.6750313538938492
+          },
+          {
+            "id": "LOG-008",
+            "chunk_id": "LOG-008:0",
+            "text": "record_id: LOG-008\nshipment_id: SHP-1008\ntitle: Late truck arrival at distribution hub\ndescription: A scheduled inbound truck missed its 08:00 appointment by three hours, creating a dock queue. Dispatch had not factored congestion around the city bypass.\nroot_cause: Inaccurate travel-time estimate and missing milestone alert.\nresolution: Add route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips.\nverification: Appointment and actual arrival timestamps were reconciled.\ncategory: Transport\npriority: High\nhub: Pune\nsupplier: Northstar",
+            "category": "Transport",
+            "priority": "High",
+            "hub": "Pune",
+            "score": 0.523447548942462
+          },
+          {
+            "id": "LOG-020",
+            "chunk_id": "LOG-020:0",
+            "text": "record_id: LOG-020\nshipment_id: SHP-1020\ntitle: Last-mile delivery proof not uploaded\ndescription: Carrier marked delivery complete but the signed proof of delivery was absent. Receiving confirmation remained open and the order could not be reconciled.\nroot_cause: Mobile proof upload failed during poor connectivity.\nresolution: Obtain signed proof of delivery; reconcile receiving confirmation and enable retry with duplicate protection.\nverification: Signed proof and receipt matched the delivery identifier.\ncategory: Transport\npriority: Medium\nhub: Singapore\nsupplier: Aster",
+            "category": "Transport",
+            "priority": "Medium",
+            "hub": "Singapore",
+            "score": 0.18065296769261815
+          },
+          {
+            "id": "LOG-010",
+            "chunk_id": "LOG-010:0",
+            "text": "record_id: LOG-010\nshipment_id: SHP-1010\ntitle: Supplier quality certificate missing\ndescription: Incoming alloy coils arrived without the required material certificate. The supplier portal listed the purchase order but no certificate attachment. The batch was isolated.\nroot_cause: Certificate transmission skipped during supplier portal upload.\nresolution: Hold the batch; request the traceable material certificate and require document validation before goods receipt release.\nverification: Quality verified the certificate against the lot identifier.\ncategory: Supplier\npriority: Critical\nhub: Singapore\nsupplier: Meridian",
+            "category": "Supplier",
+            "priority": "Critical",
+            "hub": "Singapore",
+            "score": 0.12943726165322958
+          }
+        ]
+      },
+      {
+        "query": "Temperature logger went outside spec",
+        "sparse": [
+          {
+            "id": "LOG-002",
+            "chunk_id": "LOG-002:0",
+            "text": "record_id: LOG-002\nshipment_id: SHP-1002\ntitle: Chilled shipment temperature excursion\ndescription: A refrigerated container carrying temperature-sensitive food recorded 9 C for 48 minutes above its specified 2–8 C transport band. The door sensor showed a prolonged opening during transfer.\nroot_cause: Unpowered transfer and open door during cross-dock handling.\nresolution: Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff.\nverification: Quality disposition was recorded and subsequent logger trace remained within the shipment specification.\ncategory: Cold Chain\npriority: Critical\nhub: Rotterdam\nsupplier: Northstar",
+            "category": "Cold Chain",
+            "priority": "Critical",
+            "hub": "Rotterdam",
+            "score": 0.2721079130055156
+          },
+          {
+            "id": "LOG-011",
+            "chunk_id": "LOG-011:0",
+            "text": "record_id: LOG-011\nshipment_id: SHP-1011\ntitle: Reefer power disconnected during dwell\ndescription: A cold-room staging alert showed a refrigerated trailer was unplugged for 25 minutes. Ambient temperature was high and the shipment remained sealed.\nroot_cause: No ownership assigned to power connection during shift change.\nresolution: Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist.\nverification: Power and logger records were reviewed by quality.\ncategory: Cold Chain\npriority: Critical\nhub: Singapore\nsupplier: Aster",
+            "category": "Cold Chain",
+            "priority": "Critical",
+            "hub": "Singapore",
+            "score": 0.1624494561663022
+          },
+          {
+            "id": "LOG-019",
+            "chunk_id": "LOG-019:0",
+            "text": "record_id: LOG-019\nshipment_id: SHP-1019\ntitle: Packaging humidity during cold-chain transfer\ndescription: Condensation formed inside outer cartons after a chilled load was transferred into a humid staging area. Product temperature remained within specification.\nroot_cause: Uncontrolled humidity and inadequate acclimatization process.\nresolution: Move cartons to controlled staging; request quality inspection and validate humidity-resistant packaging.\nverification: Quality disposition and staging conditions were documented.\ncategory: Cold Chain\npriority: Medium\nhub: Pune\nsupplier: Meridian",
+            "category": "Cold Chain",
+            "priority": "Medium",
+            "hub": "Pune",
+            "score": 0.11015299479859428
+          }
+        ],
+        "latent": [
+          {
+            "id": "LOG-002",
+            "chunk_id": "LOG-002:0",
+            "text": "record_id: LOG-002\nshipment_id: SHP-1002\ntitle: Chilled shipment temperature excursion\ndescription: A refrigerated container carrying temperature-sensitive food recorded 9 C for 48 minutes above its specified 2–8 C transport band. The door sensor showed a prolonged opening during transfer.\nroot_cause: Unpowered transfer and open door during cross-dock handling.\nresolution: Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff.\nverification: Quality disposition was recorded and subsequent logger trace remained within the shipment specification.\ncategory: Cold Chain\npriority: Critical\nhub: Rotterdam\nsupplier: Northstar",
+            "category": "Cold Chain",
+            "priority": "Critical",
+            "hub": "Rotterdam",
+            "score": 0.9611329144023765
+          },
+          {
+            "id": "LOG-011",
+            "chunk_id": "LOG-011:0",
+            "text": "record_id: LOG-011\nshipment_id: SHP-1011\ntitle: Reefer power disconnected during dwell\ndescription: A cold-room staging alert showed a refrigerated trailer was unplugged for 25 minutes. Ambient temperature was high and the shipment remained sealed.\nroot_cause: No ownership assigned to power connection during shift change.\nresolution: Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist.\nverification: Power and logger records were reviewed by quality.\ncategory: Cold Chain\npriority: Critical\nhub: Singapore\nsupplier: Aster",
+            "category": "Cold Chain",
+            "priority": "Critical",
+            "hub": "Singapore",
+            "score": 0.8722121057669106
+          },
+          {
+            "id": "LOG-019",
+            "chunk_id": "LOG-019:0",
+            "text": "record_id: LOG-019\nshipment_id: SHP-1019\ntitle: Packaging humidity during cold-chain transfer\ndescription: Condensation formed inside outer cartons after a chilled load was transferred into a humid staging area. Product temperature remained within specification.\nroot_cause: Uncontrolled humidity and inadequate acclimatization process.\nresolution: Move cartons to controlled staging; request quality inspection and validate humidity-resistant packaging.\nverification: Quality disposition and staging conditions were documented.\ncategory: Cold Chain\npriority: Medium\nhub: Pune\nsupplier: Meridian",
+            "category": "Cold Chain",
+            "priority": "Medium",
+            "hub": "Pune",
+            "score": 0.6578532279885587
+          },
+          {
+            "id": "LOG-005",
+            "chunk_id": "LOG-005:0",
+            "text": "record_id: LOG-005\nshipment_id: SHP-1005\ntitle: Customs hold for classification mismatch\ndescription: Import shipment was held because the commercial invoice and broker declaration used different tariff classifications. The packing list identified the same components but the declaration was inconsistent.\nroot_cause: Tariff code mismatch between invoice and customs entry.\nresolution: Ask the licensed broker to verify the correct classification; align invoice and declaration before resubmission.\nverification: Broker recorded corrected entry and customs release notice.\ncategory: Customs\npriority: Critical\nhub: Rotterdam\nsupplier: Aster",
+            "category": "Customs",
+            "priority": "Critical",
+            "hub": "Rotterdam",
+            "score": 0.10297769297671845
+          },
+          {
+            "id": "LOG-014",
+            "chunk_id": "LOG-014:0",
+            "text": "record_id: LOG-014\nshipment_id: SHP-1014\ntitle: Ocean carrier ETA unreliable after transshipment\ndescription: Container tracking showed three conflicting estimated arrival times after a hub transfer. The last carrier message was two days old.\nroot_cause: Stale carrier milestone feed and unconfirmed transshipment departure.\nresolution: Verify departure with the carrier; publish a timestamped ETA range and notify downstream appointment owners.\nverification: Carrier supplied a fresh departure event and revised arrival window.\ncategory: Transport\npriority: Medium\nhub: Rotterdam\nsupplier: Meridian",
+            "category": "Transport",
+            "priority": "Medium",
+            "hub": "Rotterdam",
+            "score": 0.05405857585280321
+          }
+        ]
+      },
+      {
+        "query": "What is the orbital period of Neptune?",
+        "sparse": [],
+        "latent": []
+      }
+    ],
+    "thresholds": {
+      "0.05": [
+        "LOG-001",
+        "LOG-008"
+      ],
+      "0.15": [
+        "LOG-001"
+      ],
+      "0.3": [],
+      "0.5": []
+    },
+    "category_filter": [
+      {
+        "id": "LOG-001",
+        "chunk_id": "LOG-001:0",
+        "text": "record_id: LOG-001\nshipment_id: SHP-1001\ntitle: Ocean freight rollover at origin\ndescription: Container booked for sailing OCN-71 was rolled after the terminal cutoff. Export documentation was approved but the truck entered the port after gate closure. Two pallets of pump assemblies missed the original vessel.\nroot_cause: Late gate-in and insufficient cutoff buffer.\nresolution: Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning.\nverification: Carrier booking confirmation and terminal gate receipt matched the revised departure.\ncategory: Transport\npriority: High\nhub: Singapore\nsupplier: Meridian",
+        "category": "Transport",
+        "priority": "High",
+        "hub": "Singapore",
+        "score": 0.04397675477833296
+      },
+      {
+        "id": "LOG-014",
+        "chunk_id": "LOG-014:0",
+        "text": "record_id: LOG-014\nshipment_id: SHP-1014\ntitle: Ocean carrier ETA unreliable after transshipment\ndescription: Container tracking showed three conflicting estimated arrival times after a hub transfer. The last carrier message was two days old.\nroot_cause: Stale carrier milestone feed and unconfirmed transshipment departure.\nresolution: Verify departure with the carrier; publish a timestamped ETA range and notify downstream appointment owners.\nverification: Carrier supplied a fresh departure event and revised arrival window.\ncategory: Transport\npriority: Medium\nhub: Rotterdam\nsupplier: Meridian",
+        "category": "Transport",
+        "priority": "Medium",
+        "hub": "Rotterdam",
+        "score": 0.028714988365953365
+      },
+      {
+        "id": "LOG-020",
+        "chunk_id": "LOG-020:0",
+        "text": "record_id: LOG-020\nshipment_id: SHP-1020\ntitle: Last-mile delivery proof not uploaded\ndescription: Carrier marked delivery complete but the signed proof of delivery was absent. Receiving confirmation remained open and the order could not be reconciled.\nroot_cause: Mobile proof upload failed during poor connectivity.\nresolution: Obtain signed proof of delivery; reconcile receiving confirmation and enable retry with duplicate protection.\nverification: Signed proof and receipt matched the delivery identifier.\ncategory: Transport\npriority: Medium\nhub: Singapore\nsupplier: Aster",
+        "category": "Transport",
+        "priority": "Medium",
+        "hub": "Singapore",
+        "score": 0.028254672586283072
+      }
+    ],
+    "batch_ms": 0.8882359998096945,
+    "single_ms": 2.801224999984697,
+    "metrics": [
+      {
+        "method": "vector",
+        "k": 3,
+        "precision": 0.4444444444444444,
+        "recall": 1.0,
+        "f1": 0.6,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.31212820003929664,
+        "estimated_context_words": 169.33333333333334,
+        "retrieved_chunk_words": 169.33333333333334
+      },
+      {
+        "method": "latent",
+        "k": 3,
+        "precision": 0.4444444444444444,
+        "recall": 1.0,
+        "f1": 0.6,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.4180791333358987,
+        "estimated_context_words": 231.53333333333333,
+        "retrieved_chunk_words": 231.53333333333333
+      },
+      {
+        "method": "keyword",
+        "k": 3,
+        "precision": 0.4444444444444444,
+        "recall": 1.0,
+        "f1": 0.6,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 3.394947133377476,
+        "estimated_context_words": 234.73333333333332,
+        "retrieved_chunk_words": 234.73333333333332
+      }
+    ]
+  }
+}

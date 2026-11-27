@@ -1,0 +1,175 @@
+{
+  "examples": {
+    "vector": {
+      "answer": "Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nQuarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. [LOG-002]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]",
+      "sources": [
+        "LOG-011",
+        "LOG-002",
+        "LOG-019"
+      ],
+      "retrieved": [
+        {
+          "id": "LOG-011",
+          "chunk_id": "LOG-011:0",
+          "text": "record_id: LOG-011\nshipment_id: SHP-1011\ntitle: Reefer power disconnected during dwell\ndescription: A cold-room staging alert showed a refrigerated trailer was unplugged for 25 minutes. Ambient temperature was high and the shipment remained sealed.\nroot_cause: No ownership assigned to power connection during shift change.\nresolution: Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist.\nverification: Power and logger records were reviewed by quality.\ncategory: Cold Chain\npriority: Critical\nhub: Singapore\nsupplier: Aster",
+          "category": "Cold Chain",
+          "priority": "Critical",
+          "hub": "Singapore",
+          "score": 0.32153378242182284
+        },
+        {
+          "id": "LOG-002",
+          "chunk_id": "LOG-002:0",
+          "text": "record_id: LOG-002\nshipment_id: SHP-1002\ntitle: Chilled shipment temperature excursion\ndescription: A refrigerated container carrying temperature-sensitive food recorded 9 C for 48 minutes above its specified 2–8 C transport band. The door sensor showed a prolonged opening during transfer.\nroot_cause: Unpowered transfer and open door during cross-dock handling.\nresolution: Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff.\nverification: Quality disposition was recorded and subsequent logger trace remained within the shipment specification.\ncategory: Cold Chain\npriority: Critical\nhub: Rotterdam\nsupplier: Northstar",
+          "category": "Cold Chain",
+          "priority": "Critical",
+          "hub": "Rotterdam",
+          "score": 0.1868730674935304
+        },
+        {
+          "id": "LOG-019",
+          "chunk_id": "LOG-019:0",
+          "text": "record_id: LOG-019\nshipment_id: SHP-1019\ntitle: Packaging humidity during cold-chain transfer\ndescription: Condensation formed inside outer cartons after a chilled load was transferred into a humid staging area. Product temperature remained within specification.\nroot_cause: Uncontrolled humidity and inadequate acclimatization process.\nresolution: Move cartons to controlled staging; request quality inspection and validate humidity-resistant packaging.\nverification: Quality disposition and staging conditions were documented.\ncategory: Cold Chain\npriority: Medium\nhub: Pune\nsupplier: Meridian",
+          "category": "Cold Chain",
+          "priority": "Medium",
+          "hub": "Pune",
+          "score": 0.06515752372609536
+        }
+      ],
+      "abstained": false
+    },
+    "hybrid": {
+      "answer": "Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nQuarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. [LOG-002]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]",
+      "sources": [
+        "LOG-011",
+        "LOG-002",
+        "LOG-019"
+      ],
+      "retrieved": [
+        {
+          "id": "LOG-011",
+          "chunk_id": "LOG-011:0",
+          "text": "record_id: LOG-011\nshipment_id: SHP-1011\ntitle: Reefer power disconnected during dwell\ndescription: A cold-room staging alert showed a refrigerated trailer was unplugged for 25 minutes. Ambient temperature was high and the shipment remained sealed.\nroot_cause: No ownership assigned to power connection during shift change.\nresolution: Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist.\nverification: Power and logger records were reviewed by quality.\ncategory: Cold Chain\npriority: Critical\nhub: Singapore\nsupplier: Aster",
+          "category": "Cold Chain",
+          "priority": "Critical",
+          "hub": "Singapore",
+          "score": 0.03278688524590164
+        },
+        {
+          "id": "LOG-002",
+          "chunk_id": "LOG-002:0",
+          "text": "record_id: LOG-002\nshipment_id: SHP-1002\ntitle: Chilled shipment temperature excursion\ndescription: A refrigerated container carrying temperature-sensitive food recorded 9 C for 48 minutes above its specified 2–8 C transport band. The door sensor showed a prolonged opening during transfer.\nroot_cause: Unpowered transfer and open door during cross-dock handling.\nresolution: Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff.\nverification: Quality disposition was recorded and subsequent logger trace remained within the shipment specification.\ncategory: Cold Chain\npriority: Critical\nhub: Rotterdam\nsupplier: Northstar",
+          "category": "Cold Chain",
+          "priority": "Critical",
+          "hub": "Rotterdam",
+          "score": 0.03225806451612903
+        },
+        {
+          "id": "LOG-019",
+          "chunk_id": "LOG-019:0",
+          "text": "record_id: LOG-019\nshipment_id: SHP-1019\ntitle: Packaging humidity during cold-chain transfer\ndescription: Condensation formed inside outer cartons after a chilled load was transferred into a humid staging area. Product temperature remained within specification.\nroot_cause: Uncontrolled humidity and inadequate acclimatization process.\nresolution: Move cartons to controlled staging; request quality inspection and validate humidity-resistant packaging.\nverification: Quality disposition and staging conditions were documented.\ncategory: Cold Chain\npriority: Medium\nhub: Pune\nsupplier: Meridian",
+          "category": "Cold Chain",
+          "priority": "Medium",
+          "hub": "Pune",
+          "score": 0.031746031746031744
+        }
+      ],
+      "abstained": false
+    },
+    "keyword": {
+      "answer": "Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nQuarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. [LOG-002]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]",
+      "sources": [
+        "LOG-011",
+        "LOG-002",
+        "LOG-019"
+      ],
+      "retrieved": [
+        {
+          "id": "LOG-011",
+          "chunk_id": "LOG-011:0",
+          "text": "record_id: LOG-011\nshipment_id: SHP-1011\ntitle: Reefer power disconnected during dwell\ndescription: A cold-room staging alert showed a refrigerated trailer was unplugged for 25 minutes. Ambient temperature was high and the shipment remained sealed.\nroot_cause: No ownership assigned to power connection during shift change.\nresolution: Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist.\nverification: Power and logger records were reviewed by quality.\ncategory: Cold Chain\npriority: Critical\nhub: Singapore\nsupplier: Aster",
+          "category": "Cold Chain",
+          "priority": "Critical",
+          "hub": "Singapore",
+          "score": 0.5
+        },
+        {
+          "id": "LOG-002",
+          "chunk_id": "LOG-002:0",
+          "text": "record_id: LOG-002\nshipment_id: SHP-1002\ntitle: Chilled shipment temperature excursion\ndescription: A refrigerated container carrying temperature-sensitive food recorded 9 C for 48 minutes above its specified 2–8 C transport band. The door sensor showed a prolonged opening during transfer.\nroot_cause: Unpowered transfer and open door during cross-dock handling.\nresolution: Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff.\nverification: Quality disposition was recorded and subsequent logger trace remained within the shipment specification.\ncategory: Cold Chain\npriority: Critical\nhub: Rotterdam\nsupplier: Northstar",
+          "category": "Cold Chain",
+          "priority": "Critical",
+          "hub": "Rotterdam",
+          "score": 0.4
+        },
+        {
+          "id": "LOG-019",
+          "chunk_id": "LOG-019:0",
+          "text": "record_id: LOG-019\nshipment_id: SHP-1019\ntitle: Packaging humidity during cold-chain transfer\ndescription: Condensation formed inside outer cartons after a chilled load was transferred into a humid staging area. Product temperature remained within specification.\nroot_cause: Uncontrolled humidity and inadequate acclimatization process.\nresolution: Move cartons to controlled staging; request quality inspection and validate humidity-resistant packaging.\nverification: Quality disposition and staging conditions were documented.\ncategory: Cold Chain\npriority: Medium\nhub: Pune\nsupplier: Meridian",
+          "category": "Cold Chain",
+          "priority": "Medium",
+          "hub": "Pune",
+          "score": 0.2
+        }
+      ],
+      "abstained": false
+    },
+    "filtered": {
+      "answer": "Insufficient evidence in the logistics records. Consult the responsible operations owner.",
+      "sources": [],
+      "retrieved": [],
+      "abstained": true
+    },
+    "abstention": {
+      "answer": "Insufficient evidence in the logistics records. Consult the responsible operations owner.",
+      "sources": [],
+      "retrieved": [],
+      "abstained": true
+    },
+    "mmr": {
+      "answer": "Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nQuarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. [LOG-002]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]",
+      "sources": [
+        "LOG-011",
+        "LOG-002",
+        "LOG-019"
+      ],
+      "retrieved": [
+        {
+          "id": "LOG-011",
+          "chunk_id": "LOG-011:0",
+          "text": "record_id: LOG-011\nshipment_id: SHP-1011\ntitle: Reefer power disconnected during dwell\ndescription: A cold-room staging alert showed a refrigerated trailer was unplugged for 25 minutes. Ambient temperature was high and the shipment remained sealed.\nroot_cause: No ownership assigned to power connection during shift change.\nresolution: Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist.\nverification: Power and logger records were reviewed by quality.\ncategory: Cold Chain\npriority: Critical\nhub: Singapore\nsupplier: Aster",
+          "category": "Cold Chain",
+          "priority": "Critical",
+          "hub": "Singapore",
+          "score": 0.32153378242182284
+        },
+        {
+          "id": "LOG-002",
+          "chunk_id": "LOG-002:0",
+          "text": "record_id: LOG-002\nshipment_id: SHP-1002\ntitle: Chilled shipment temperature excursion\ndescription: A refrigerated container carrying temperature-sensitive food recorded 9 C for 48 minutes above its specified 2–8 C transport band. The door sensor showed a prolonged opening during transfer.\nroot_cause: Unpowered transfer and open door during cross-dock handling.\nresolution: Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff.\nverification: Quality disposition was recorded and subsequent logger trace remained within the shipment specification.\ncategory: Cold Chain\npriority: Critical\nhub: Rotterdam\nsupplier: Northstar",
+          "category": "Cold Chain",
+          "priority": "Critical",
+          "hub": "Rotterdam",
+          "score": 0.1868730674935304
+        },
+        {
+          "id": "LOG-019",
+          "chunk_id": "LOG-019:0",
+          "text": "record_id: LOG-019\nshipment_id: SHP-1019\ntitle: Packaging humidity during cold-chain transfer\ndescription: Condensation formed inside outer cartons after a chilled load was transferred into a humid staging area. Product temperature remained within specification.\nroot_cause: Uncontrolled humidity and inadequate acclimatization process.\nresolution: Move cartons to controlled staging; request quality inspection and validate humidity-resistant packaging.\nverification: Quality disposition and staging conditions were documented.\ncategory: Cold Chain\npriority: Medium\nhub: Pune\nsupplier: Meridian",
+          "category": "Cold Chain",
+          "priority": "Medium",
+          "hub": "Pune",
+          "score": 0.06515752372609536
+        }
+      ],
+      "abstained": false
+    }
+  },
+  "response_modes": {
+    "stuff": "Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nQuarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. [LOG-002]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]",
+    "map_reduce": "Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nQuarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. [LOG-002]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]",
+    "refine": "Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nQuarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. [LOG-002]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]",
+    "map_rerank": "Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]"
+  },
+  "note": "Offline modes are extractive demonstrations, not LLM response-mode experiments."
+}

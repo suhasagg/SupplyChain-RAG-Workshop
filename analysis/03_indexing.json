@@ -1,0 +1,3390 @@
+{
+  "comparison": {
+    "vector": {
+      "method": "vector",
+      "k": 3,
+      "precision": 0.4444444444444444,
+      "recall": 1.0,
+      "f1": 0.6,
+      "mrr": 1.0,
+      "hit": 1.0,
+      "exact_fact_coverage": 1.0,
+      "extractive_groundedness": 1.0,
+      "citation_valid": 1.0,
+      "latency_ms": 0.3206237999620498,
+      "estimated_context_words": 169.33333333333334,
+      "retrieved_chunk_words": 169.33333333333334
+    },
+    "summary": {
+      "method": "summary",
+      "k": 20,
+      "precision": 0.06666666666666667,
+      "recall": 1.0,
+      "f1": 0.1240981240981241,
+      "mrr": 0.27645502645502645,
+      "hit": 1.0,
+      "exact_fact_coverage": 1.0,
+      "extractive_groundedness": 1.0,
+      "citation_valid": 1.0,
+      "latency_ms": 0.4962007333839817,
+      "estimated_context_words": 1536.0,
+      "retrieved_chunk_words": 1536.0
+    },
+    "tree": {
+      "method": "tree",
+      "k": 3,
+      "precision": 0.4444444444444444,
+      "recall": 1.0,
+      "f1": 0.6,
+      "mrr": 1.0,
+      "hit": 1.0,
+      "exact_fact_coverage": 1.0,
+      "extractive_groundedness": 1.0,
+      "citation_valid": 1.0,
+      "latency_ms": 0.34345679996476974,
+      "estimated_context_words": 169.33333333333334,
+      "retrieved_chunk_words": 169.33333333333334
+    },
+    "keyword": {
+      "method": "keyword",
+      "k": 3,
+      "precision": 0.4444444444444444,
+      "recall": 1.0,
+      "f1": 0.6,
+      "mrr": 1.0,
+      "hit": 1.0,
+      "exact_fact_coverage": 1.0,
+      "extractive_groundedness": 1.0,
+      "citation_valid": 1.0,
+      "latency_ms": 3.5013432666043323,
+      "estimated_context_words": 234.73333333333332,
+      "retrieved_chunk_words": 234.73333333333332
+    },
+    "hybrid": {
+      "method": "hybrid",
+      "k": 3,
+      "precision": 0.4444444444444444,
+      "recall": 1.0,
+      "f1": 0.6,
+      "mrr": 1.0,
+      "hit": 1.0,
+      "exact_fact_coverage": 1.0,
+      "extractive_groundedness": 1.0,
+      "citation_valid": 1.0,
+      "latency_ms": 3.8527513999421594,
+      "estimated_context_words": 231.33333333333334,
+      "retrieved_chunk_words": 231.33333333333334
+    },
+    "latent": {
+      "method": "latent",
+      "k": 3,
+      "precision": 0.4444444444444444,
+      "recall": 1.0,
+      "f1": 0.6,
+      "mrr": 1.0,
+      "hit": 1.0,
+      "exact_fact_coverage": 1.0,
+      "extractive_groundedness": 1.0,
+      "citation_valid": 1.0,
+      "latency_ms": 0.4252370666714948,
+      "estimated_context_words": 231.53333333333333,
+      "retrieved_chunk_words": 231.53333333333333
+    }
+  },
+  "query_rows": {
+    "vector": [
+      {
+        "query_id": "Q01",
+        "question": "What should planning do when a container misses its ocean vessel cutoff?",
+        "expected": [
+          "LOG-001"
+        ],
+        "retrieved": [
+          "LOG-001"
+        ],
+        "answer": "Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning. [LOG-001]",
+        "reference": "Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning.",
+        "scores": [
+          0.239806
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.4413139999996929,
+        "retrieved_chunk_words": 89,
+        "estimated_context_words": 89
+      },
+      {
+        "query_id": "Q02",
+        "question": "A refrigerated food shipment went above the temperature limit and its door was open; what next?",
+        "expected": [
+          "LOG-002"
+        ],
+        "retrieved": [
+          "LOG-002",
+          "LOG-011",
+          "LOG-019"
+        ],
+        "answer": "Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. [LOG-002]\nReconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]",
+        "reference": "Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff.",
+        "scores": [
+          0.293106,
+          0.138356,
+          0.069946
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.3625260001172137,
+        "retrieved_chunk_words": 235,
+        "estimated_context_words": 235
+      },
+      {
+        "query_id": "Q03",
+        "question": "How do we resolve a physical count discrepancy from queued mobile picks?",
+        "expected": [
+          "LOG-003"
+        ],
+        "retrieved": [
+          "LOG-003",
+          "LOG-018",
+          "LOG-017"
+        ],
+        "answer": "Reconcile queued scans; recount the bin with two operators and post an approved inventory adjustment. [LOG-003]\nReverse the duplicate receipt through approval; enforce unique receipt event identifiers and reconcile the physical count. [LOG-018]\nCorrect currency using the approved purchase order; obtain broker review and reissue the consistent document set. [LOG-017]",
+        "reference": "Reconcile queued scans; recount the bin with two operators and post an approved inventory adjustment.",
+        "scores": [
+          0.217996,
+          0.170357,
+          0.060157
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.32191499985856353,
+        "retrieved_chunk_words": 225,
+        "estimated_context_words": 225
+      },
+      {
+        "query_id": "Q04",
+        "question": "A vendor missed its quantity commitment because a press failed. What recovery is documented?",
+        "expected": [
+          "LOG-004"
+        ],
+        "retrieved": [
+          "LOG-004",
+          "LOG-008"
+        ],
+        "answer": "Agree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. [LOG-004]\nAdd route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. [LOG-008]",
+        "reference": "Agree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly.",
+        "scores": [
+          0.141341,
+          0.078909
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.3464810001787555,
+        "retrieved_chunk_words": 159,
+        "estimated_context_words": 159
+      },
+      {
+        "query_id": "Q05",
+        "question": "The import broker reports different tariff codes on invoice and entry. How should it be resolved?",
+        "expected": [
+          "LOG-005"
+        ],
+        "retrieved": [
+          "LOG-005",
+          "LOG-017",
+          "LOG-012"
+        ],
+        "answer": "Ask the licensed broker to verify the correct classification; align invoice and declaration before resubmission. [LOG-005]\nCorrect currency using the approved purchase order; obtain broker review and reissue the consistent document set. [LOG-017]\nGenerate a complete packing list; validate carton counts and weights with shipping records before broker submission. [LOG-012]",
+        "reference": "Ask the licensed broker to verify the correct classification; align invoice and declaration before resubmission.",
+        "scores": [
+          0.412977,
+          0.113687,
+          0.09611
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.32904499994401704,
+        "retrieved_chunk_words": 227,
+        "estimated_context_words": 227
+      },
+      {
+        "query_id": "Q06",
+        "question": "What should we do about crushed cartons caused by stacking?",
+        "expected": [
+          "LOG-006"
+        ],
+        "retrieved": [
+          "LOG-006",
+          "LOG-019"
+        ],
+        "answer": "Segregate damaged cartons; inspect contents; add no-stack handling labels and verify carrier loading plan. [LOG-006]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]",
+        "reference": "Segregate damaged cartons; inspect contents; add no-stack handling labels and verify carrier loading plan.",
+        "scores": [
+          0.338482,
+          0.154645
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.2930509999714559,
+        "retrieved_chunk_words": 148,
+        "estimated_context_words": 148
+      },
+      {
+        "query_id": "Q07",
+        "question": "How do we correct demand forecast bias after a promotion?",
+        "expected": [
+          "LOG-007"
+        ],
+        "retrieved": [
+          "LOG-007"
+        ],
+        "answer": "Remove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval. [LOG-007]",
+        "reference": "Remove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval.",
+        "scores": [
+          0.287534
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.29414299979180214,
+        "retrieved_chunk_words": 76,
+        "estimated_context_words": 76
+      },
+      {
+        "query_id": "Q08",
+        "question": "A truck missed its dock appointment due to traffic. What is the response?",
+        "expected": [
+          "LOG-008"
+        ],
+        "retrieved": [
+          "LOG-008",
+          "LOG-015",
+          "LOG-001"
+        ],
+        "answer": "Add route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. [LOG-008]\nCap appointments by available dock doors; stagger arrival windows and reserve urgent capacity. [LOG-015]\nRebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning. [LOG-001]",
+        "reference": "Add route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips.",
+        "scores": [
+          0.306237,
+          0.117704,
+          0.095752
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.28212400002303184,
+        "retrieved_chunk_words": 236,
+        "estimated_context_words": 236
+      },
+      {
+        "query_id": "Q09",
+        "question": "How can warehouse prevent picking the wrong look-alike variant?",
+        "expected": [
+          "LOG-009"
+        ],
+        "retrieved": [
+          "LOG-009"
+        ],
+        "answer": "Enforce item barcode verification; separate look-alike SKUs and conduct targeted picker training. [LOG-009]",
+        "reference": "Enforce item barcode verification; separate look-alike SKUs and conduct targeted picker training.",
+        "scores": [
+          0.25489
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.3420739999455691,
+        "retrieved_chunk_words": 70,
+        "estimated_context_words": 70
+      },
+      {
+        "query_id": "Q10",
+        "question": "What should happen if an alloy shipment has no material certificate?",
+        "expected": [
+          "LOG-010"
+        ],
+        "retrieved": [
+          "LOG-010",
+          "LOG-011"
+        ],
+        "answer": "Hold the batch; request the traceable material certificate and require document validation before goods receipt release. [LOG-010]\nReconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]",
+        "reference": "Hold the batch; request the traceable material certificate and require document validation before goods receipt release.",
+        "scores": [
+          0.313819,
+          0.066376
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.29666699992958456,
+        "retrieved_chunk_words": 154,
+        "estimated_context_words": 154
+      },
+      {
+        "query_id": "Q11",
+        "question": "What controls address temperature excursions and reefer power interruption during handoff?",
+        "expected": [
+          "LOG-002",
+          "LOG-011"
+        ],
+        "retrieved": [
+          "LOG-011",
+          "LOG-002",
+          "LOG-019"
+        ],
+        "answer": "Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nQuarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. [LOG-002]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]",
+        "reference": "Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist.",
+        "scores": [
+          0.321534,
+          0.186873,
+          0.065158
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.30647099993075244,
+        "retrieved_chunk_words": 235,
+        "estimated_context_words": 235
+      },
+      {
+        "query_id": "Q12",
+        "question": "What documentation is needed when tariff classification and packing list are both incorrect?",
+        "expected": [
+          "LOG-005",
+          "LOG-012"
+        ],
+        "retrieved": [
+          "LOG-005",
+          "LOG-012"
+        ],
+        "answer": "Ask the licensed broker to verify the correct classification; align invoice and declaration before resubmission. [LOG-005]\nGenerate a complete packing list; validate carton counts and weights with shipping records before broker submission. [LOG-012]",
+        "reference": "Ask the licensed broker to verify the correct classification; align invoice and declaration before resubmission. Generate a complete packing list; validate carton counts and weights with shipping records before broker submission.",
+        "scores": [
+          0.270673,
+          0.18196
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.3205519997209194,
+        "retrieved_chunk_words": 156,
+        "estimated_context_words": 156
+      },
+      {
+        "query_id": "Q13",
+        "question": "How can we manage low stock from lead-time increases and forecast bias?",
+        "expected": [
+          "LOG-007",
+          "LOG-013"
+        ],
+        "retrieved": [
+          "LOG-013",
+          "LOG-007"
+        ],
+        "answer": "Review lead-time variability; update approved reorder point and safety stock; raise replenishment exception. [LOG-013]\nRemove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval. [LOG-007]",
+        "reference": "Remove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval. Review lead-time variability; update approved reorder point and safety stock; raise replenishment exception.",
+        "scores": [
+          0.319245,
+          0.293434
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.289005000013276,
+        "retrieved_chunk_words": 155,
+        "estimated_context_words": 155
+      },
+      {
+        "query_id": "Q14",
+        "question": "How do we improve supplier delivery recovery and OTIF reporting?",
+        "expected": [
+          "LOG-004",
+          "LOG-016"
+        ],
+        "retrieved": [
+          "LOG-016",
+          "LOG-020",
+          "LOG-004"
+        ],
+        "answer": "Define OTIF against committed receipt date and full ordered quantity; reconcile the scorecard to receiving events. [LOG-016]\nObtain signed proof of delivery; reconcile receiving confirmation and enable retry with duplicate protection. [LOG-020]\nAgree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. [LOG-004]",
+        "reference": "Agree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. Define OTIF against committed receipt date and full ordered quantity; reconcile the scorecard to receiving events.",
+        "scores": [
+          0.237677,
+          0.162939,
+          0.161399
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.2787899998111243,
+        "retrieved_chunk_words": 228,
+        "estimated_context_words": 228
+      },
+      {
+        "query_id": "Q15",
+        "question": "How should a hub handle late trucks and overlapping dock appointments?",
+        "expected": [
+          "LOG-008",
+          "LOG-015"
+        ],
+        "retrieved": [
+          "LOG-008",
+          "LOG-015"
+        ],
+        "answer": "Add route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. [LOG-008]\nCap appointments by available dock doors; stagger arrival windows and reserve urgent capacity. [LOG-015]",
+        "reference": "Add route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. Cap appointments by available dock doors; stagger arrival windows and reserve urgent capacity.",
+        "scores": [
+          0.186602,
+          0.117028
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.3051990001949889,
+        "retrieved_chunk_words": 147,
+        "estimated_context_words": 147
+      }
+    ],
+    "summary": [
+      {
+        "query_id": "Q01",
+        "question": "What should planning do when a container misses its ocean vessel cutoff?",
+        "expected": [
+          "LOG-001"
+        ],
+        "retrieved": [
+          "LOG-001",
+          "LOG-002",
+          "LOG-003",
+          "LOG-004",
+          "LOG-005",
+          "LOG-006",
+          "LOG-007",
+          "LOG-008",
+          "LOG-009",
+          "LOG-010",
+          "LOG-011",
+          "LOG-012",
+          "LOG-013",
+          "LOG-014",
+          "LOG-015",
+          "LOG-016",
+          "LOG-017",
+          "LOG-018",
+          "LOG-019",
+          "LOG-020"
+        ],
+        "answer": "Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning. [LOG-001]\nQuarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. [LOG-002]\nReconcile queued scans; recount the bin with two operators and post an approved inventory adjustment. [LOG-003]\nAgree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. [LOG-004]\nAsk the licensed broker to verify the correct classification; align invoice and declaration before resubmission. [LOG-005]\nSegregate damaged cartons; inspect contents; add no-stack handling labels and verify carrier loading plan. [LOG-006]\nRemove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval. [LOG-007]\nAdd route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. [LOG-008]\nEnforce item barcode verification; separate look-alike SKUs and conduct targeted picker training. [LOG-009]\nHold the batch; request the traceable material certificate and require document validation before goods receipt release. [LOG-010]\nReconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nGenerate a complete packing list; validate carton counts and weights with shipping records before broker submission. [LOG-012]\nReview lead-time variability; update approved reorder point and safety stock; raise replenishment exception. [LOG-013]\nVerify departure with the carrier; publish a timestamped ETA range and notify downstream appointment owners. [LOG-014]\nCap appointments by available dock doors; stagger arrival windows and reserve urgent capacity. [LOG-015]\nDefine OTIF against committed receipt date and full ordered quantity; reconcile the scorecard to receiving events. [LOG-016]\nCorrect currency using the approved purchase order; obtain broker review and reissue the consistent document set. [LOG-017]\nReverse the duplicate receipt through approval; enforce unique receipt event identifiers and reconcile the physical count. [LOG-018]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]\nObtain signed proof of delivery; reconcile receiving confirmation and enable retry with duplicate protection. [LOG-020]",
+        "reference": "Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning.",
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "precision": 0.05,
+        "recall": 1.0,
+        "f1": 0.09523809523809523,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.6596329999410955,
+        "retrieved_chunk_words": 1536,
+        "estimated_context_words": 1536
+      },
+      {
+        "query_id": "Q02",
+        "question": "A refrigerated food shipment went above the temperature limit and its door was open; what next?",
+        "expected": [
+          "LOG-002"
+        ],
+        "retrieved": [
+          "LOG-001",
+          "LOG-002",
+          "LOG-003",
+          "LOG-004",
+          "LOG-005",
+          "LOG-006",
+          "LOG-007",
+          "LOG-008",
+          "LOG-009",
+          "LOG-010",
+          "LOG-011",
+          "LOG-012",
+          "LOG-013",
+          "LOG-014",
+          "LOG-015",
+          "LOG-016",
+          "LOG-017",
+          "LOG-018",
+          "LOG-019",
+          "LOG-020"
+        ],
+        "answer": "Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning. [LOG-001]\nQuarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. [LOG-002]\nReconcile queued scans; recount the bin with two operators and post an approved inventory adjustment. [LOG-003]\nAgree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. [LOG-004]\nAsk the licensed broker to verify the correct classification; align invoice and declaration before resubmission. [LOG-005]\nSegregate damaged cartons; inspect contents; add no-stack handling labels and verify carrier loading plan. [LOG-006]\nRemove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval. [LOG-007]\nAdd route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. [LOG-008]\nEnforce item barcode verification; separate look-alike SKUs and conduct targeted picker training. [LOG-009]\nHold the batch; request the traceable material certificate and require document validation before goods receipt release. [LOG-010]\nReconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nGenerate a complete packing list; validate carton counts and weights with shipping records before broker submission. [LOG-012]\nReview lead-time variability; update approved reorder point and safety stock; raise replenishment exception. [LOG-013]\nVerify departure with the carrier; publish a timestamped ETA range and notify downstream appointment owners. [LOG-014]\nCap appointments by available dock doors; stagger arrival windows and reserve urgent capacity. [LOG-015]\nDefine OTIF against committed receipt date and full ordered quantity; reconcile the scorecard to receiving events. [LOG-016]\nCorrect currency using the approved purchase order; obtain broker review and reissue the consistent document set. [LOG-017]\nReverse the duplicate receipt through approval; enforce unique receipt event identifiers and reconcile the physical count. [LOG-018]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]\nObtain signed proof of delivery; reconcile receiving confirmation and enable retry with duplicate protection. [LOG-020]",
+        "reference": "Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff.",
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "precision": 0.05,
+        "recall": 1.0,
+        "f1": 0.09523809523809523,
+        "mrr": 0.5,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.4213440001876734,
+        "retrieved_chunk_words": 1536,
+        "estimated_context_words": 1536
+      },
+      {
+        "query_id": "Q03",
+        "question": "How do we resolve a physical count discrepancy from queued mobile picks?",
+        "expected": [
+          "LOG-003"
+        ],
+        "retrieved": [
+          "LOG-001",
+          "LOG-002",
+          "LOG-003",
+          "LOG-004",
+          "LOG-005",
+          "LOG-006",
+          "LOG-007",
+          "LOG-008",
+          "LOG-009",
+          "LOG-010",
+          "LOG-011",
+          "LOG-012",
+          "LOG-013",
+          "LOG-014",
+          "LOG-015",
+          "LOG-016",
+          "LOG-017",
+          "LOG-018",
+          "LOG-019",
+          "LOG-020"
+        ],
+        "answer": "Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning. [LOG-001]\nQuarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. [LOG-002]\nReconcile queued scans; recount the bin with two operators and post an approved inventory adjustment. [LOG-003]\nAgree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. [LOG-004]\nAsk the licensed broker to verify the correct classification; align invoice and declaration before resubmission. [LOG-005]\nSegregate damaged cartons; inspect contents; add no-stack handling labels and verify carrier loading plan. [LOG-006]\nRemove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval. [LOG-007]\nAdd route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. [LOG-008]\nEnforce item barcode verification; separate look-alike SKUs and conduct targeted picker training. [LOG-009]\nHold the batch; request the traceable material certificate and require document validation before goods receipt release. [LOG-010]\nReconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nGenerate a complete packing list; validate carton counts and weights with shipping records before broker submission. [LOG-012]\nReview lead-time variability; update approved reorder point and safety stock; raise replenishment exception. [LOG-013]\nVerify departure with the carrier; publish a timestamped ETA range and notify downstream appointment owners. [LOG-014]\nCap appointments by available dock doors; stagger arrival windows and reserve urgent capacity. [LOG-015]\nDefine OTIF against committed receipt date and full ordered quantity; reconcile the scorecard to receiving events. [LOG-016]\nCorrect currency using the approved purchase order; obtain broker review and reissue the consistent document set. [LOG-017]\nReverse the duplicate receipt through approval; enforce unique receipt event identifiers and reconcile the physical count. [LOG-018]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]\nObtain signed proof of delivery; reconcile receiving confirmation and enable retry with duplicate protection. [LOG-020]",
+        "reference": "Reconcile queued scans; recount the bin with two operators and post an approved inventory adjustment.",
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "precision": 0.05,
+        "recall": 1.0,
+        "f1": 0.09523809523809523,
+        "mrr": 0.3333333333333333,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.5519699998330907,
+        "retrieved_chunk_words": 1536,
+        "estimated_context_words": 1536
+      },
+      {
+        "query_id": "Q04",
+        "question": "A vendor missed its quantity commitment because a press failed. What recovery is documented?",
+        "expected": [
+          "LOG-004"
+        ],
+        "retrieved": [
+          "LOG-001",
+          "LOG-002",
+          "LOG-003",
+          "LOG-004",
+          "LOG-005",
+          "LOG-006",
+          "LOG-007",
+          "LOG-008",
+          "LOG-009",
+          "LOG-010",
+          "LOG-011",
+          "LOG-012",
+          "LOG-013",
+          "LOG-014",
+          "LOG-015",
+          "LOG-016",
+          "LOG-017",
+          "LOG-018",
+          "LOG-019",
+          "LOG-020"
+        ],
+        "answer": "Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning. [LOG-001]\nQuarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. [LOG-002]\nReconcile queued scans; recount the bin with two operators and post an approved inventory adjustment. [LOG-003]\nAgree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. [LOG-004]\nAsk the licensed broker to verify the correct classification; align invoice and declaration before resubmission. [LOG-005]\nSegregate damaged cartons; inspect contents; add no-stack handling labels and verify carrier loading plan. [LOG-006]\nRemove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval. [LOG-007]\nAdd route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. [LOG-008]\nEnforce item barcode verification; separate look-alike SKUs and conduct targeted picker training. [LOG-009]\nHold the batch; request the traceable material certificate and require document validation before goods receipt release. [LOG-010]\nReconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nGenerate a complete packing list; validate carton counts and weights with shipping records before broker submission. [LOG-012]\nReview lead-time variability; update approved reorder point and safety stock; raise replenishment exception. [LOG-013]\nVerify departure with the carrier; publish a timestamped ETA range and notify downstream appointment owners. [LOG-014]\nCap appointments by available dock doors; stagger arrival windows and reserve urgent capacity. [LOG-015]\nDefine OTIF against committed receipt date and full ordered quantity; reconcile the scorecard to receiving events. [LOG-016]\nCorrect currency using the approved purchase order; obtain broker review and reissue the consistent document set. [LOG-017]\nReverse the duplicate receipt through approval; enforce unique receipt event identifiers and reconcile the physical count. [LOG-018]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]\nObtain signed proof of delivery; reconcile receiving confirmation and enable retry with duplicate protection. [LOG-020]",
+        "reference": "Agree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly.",
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "precision": 0.05,
+        "recall": 1.0,
+        "f1": 0.09523809523809523,
+        "mrr": 0.25,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.393452000025718,
+        "retrieved_chunk_words": 1536,
+        "estimated_context_words": 1536
+      },
+      {
+        "query_id": "Q05",
+        "question": "The import broker reports different tariff codes on invoice and entry. How should it be resolved?",
+        "expected": [
+          "LOG-005"
+        ],
+        "retrieved": [
+          "LOG-001",
+          "LOG-002",
+          "LOG-003",
+          "LOG-004",
+          "LOG-005",
+          "LOG-006",
+          "LOG-007",
+          "LOG-008",
+          "LOG-009",
+          "LOG-010",
+          "LOG-011",
+          "LOG-012",
+          "LOG-013",
+          "LOG-014",
+          "LOG-015",
+          "LOG-016",
+          "LOG-017",
+          "LOG-018",
+          "LOG-019",
+          "LOG-020"
+        ],
+        "answer": "Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning. [LOG-001]\nQuarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. [LOG-002]\nReconcile queued scans; recount the bin with two operators and post an approved inventory adjustment. [LOG-003]\nAgree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. [LOG-004]\nAsk the licensed broker to verify the correct classification; align invoice and declaration before resubmission. [LOG-005]\nSegregate damaged cartons; inspect contents; add no-stack handling labels and verify carrier loading plan. [LOG-006]\nRemove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval. [LOG-007]\nAdd route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. [LOG-008]\nEnforce item barcode verification; separate look-alike SKUs and conduct targeted picker training. [LOG-009]\nHold the batch; request the traceable material certificate and require document validation before goods receipt release. [LOG-010]\nReconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nGenerate a complete packing list; validate carton counts and weights with shipping records before broker submission. [LOG-012]\nReview lead-time variability; update approved reorder point and safety stock; raise replenishment exception. [LOG-013]\nVerify departure with the carrier; publish a timestamped ETA range and notify downstream appointment owners. [LOG-014]\nCap appointments by available dock doors; stagger arrival windows and reserve urgent capacity. [LOG-015]\nDefine OTIF against committed receipt date and full ordered quantity; reconcile the scorecard to receiving events. [LOG-016]\nCorrect currency using the approved purchase order; obtain broker review and reissue the consistent document set. [LOG-017]\nReverse the duplicate receipt through approval; enforce unique receipt event identifiers and reconcile the physical count. [LOG-018]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]\nObtain signed proof of delivery; reconcile receiving confirmation and enable retry with duplicate protection. [LOG-020]",
+        "reference": "Ask the licensed broker to verify the correct classification; align invoice and declaration before resubmission.",
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "precision": 0.05,
+        "recall": 1.0,
+        "f1": 0.09523809523809523,
+        "mrr": 0.2,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.4101980002815253,
+        "retrieved_chunk_words": 1536,
+        "estimated_context_words": 1536
+      },
+      {
+        "query_id": "Q06",
+        "question": "What should we do about crushed cartons caused by stacking?",
+        "expected": [
+          "LOG-006"
+        ],
+        "retrieved": [
+          "LOG-001",
+          "LOG-002",
+          "LOG-003",
+          "LOG-004",
+          "LOG-005",
+          "LOG-006",
+          "LOG-007",
+          "LOG-008",
+          "LOG-009",
+          "LOG-010",
+          "LOG-011",
+          "LOG-012",
+          "LOG-013",
+          "LOG-014",
+          "LOG-015",
+          "LOG-016",
+          "LOG-017",
+          "LOG-018",
+          "LOG-019",
+          "LOG-020"
+        ],
+        "answer": "Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning. [LOG-001]\nQuarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. [LOG-002]\nReconcile queued scans; recount the bin with two operators and post an approved inventory adjustment. [LOG-003]\nAgree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. [LOG-004]\nAsk the licensed broker to verify the correct classification; align invoice and declaration before resubmission. [LOG-005]\nSegregate damaged cartons; inspect contents; add no-stack handling labels and verify carrier loading plan. [LOG-006]\nRemove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval. [LOG-007]\nAdd route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. [LOG-008]\nEnforce item barcode verification; separate look-alike SKUs and conduct targeted picker training. [LOG-009]\nHold the batch; request the traceable material certificate and require document validation before goods receipt release. [LOG-010]\nReconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nGenerate a complete packing list; validate carton counts and weights with shipping records before broker submission. [LOG-012]\nReview lead-time variability; update approved reorder point and safety stock; raise replenishment exception. [LOG-013]\nVerify departure with the carrier; publish a timestamped ETA range and notify downstream appointment owners. [LOG-014]\nCap appointments by available dock doors; stagger arrival windows and reserve urgent capacity. [LOG-015]\nDefine OTIF against committed receipt date and full ordered quantity; reconcile the scorecard to receiving events. [LOG-016]\nCorrect currency using the approved purchase order; obtain broker review and reissue the consistent document set. [LOG-017]\nReverse the duplicate receipt through approval; enforce unique receipt event identifiers and reconcile the physical count. [LOG-018]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]\nObtain signed proof of delivery; reconcile receiving confirmation and enable retry with duplicate protection. [LOG-020]",
+        "reference": "Segregate damaged cartons; inspect contents; add no-stack handling labels and verify carrier loading plan.",
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "precision": 0.05,
+        "recall": 1.0,
+        "f1": 0.09523809523809523,
+        "mrr": 0.16666666666666666,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.6710600000587874,
+        "retrieved_chunk_words": 1536,
+        "estimated_context_words": 1536
+      },
+      {
+        "query_id": "Q07",
+        "question": "How do we correct demand forecast bias after a promotion?",
+        "expected": [
+          "LOG-007"
+        ],
+        "retrieved": [
+          "LOG-001",
+          "LOG-002",
+          "LOG-003",
+          "LOG-004",
+          "LOG-005",
+          "LOG-006",
+          "LOG-007",
+          "LOG-008",
+          "LOG-009",
+          "LOG-010",
+          "LOG-011",
+          "LOG-012",
+          "LOG-013",
+          "LOG-014",
+          "LOG-015",
+          "LOG-016",
+          "LOG-017",
+          "LOG-018",
+          "LOG-019",
+          "LOG-020"
+        ],
+        "answer": "Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning. [LOG-001]\nQuarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. [LOG-002]\nReconcile queued scans; recount the bin with two operators and post an approved inventory adjustment. [LOG-003]\nAgree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. [LOG-004]\nAsk the licensed broker to verify the correct classification; align invoice and declaration before resubmission. [LOG-005]\nSegregate damaged cartons; inspect contents; add no-stack handling labels and verify carrier loading plan. [LOG-006]\nRemove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval. [LOG-007]\nAdd route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. [LOG-008]\nEnforce item barcode verification; separate look-alike SKUs and conduct targeted picker training. [LOG-009]\nHold the batch; request the traceable material certificate and require document validation before goods receipt release. [LOG-010]\nReconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nGenerate a complete packing list; validate carton counts and weights with shipping records before broker submission. [LOG-012]\nReview lead-time variability; update approved reorder point and safety stock; raise replenishment exception. [LOG-013]\nVerify departure with the carrier; publish a timestamped ETA range and notify downstream appointment owners. [LOG-014]\nCap appointments by available dock doors; stagger arrival windows and reserve urgent capacity. [LOG-015]\nDefine OTIF against committed receipt date and full ordered quantity; reconcile the scorecard to receiving events. [LOG-016]\nCorrect currency using the approved purchase order; obtain broker review and reissue the consistent document set. [LOG-017]\nReverse the duplicate receipt through approval; enforce unique receipt event identifiers and reconcile the physical count. [LOG-018]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]\nObtain signed proof of delivery; reconcile receiving confirmation and enable retry with duplicate protection. [LOG-020]",
+        "reference": "Remove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval.",
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "precision": 0.05,
+        "recall": 1.0,
+        "f1": 0.09523809523809523,
+        "mrr": 0.14285714285714285,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.5265220002002025,
+        "retrieved_chunk_words": 1536,
+        "estimated_context_words": 1536
+      },
+      {
+        "query_id": "Q08",
+        "question": "A truck missed its dock appointment due to traffic. What is the response?",
+        "expected": [
+          "LOG-008"
+        ],
+        "retrieved": [
+          "LOG-001",
+          "LOG-002",
+          "LOG-003",
+          "LOG-004",
+          "LOG-005",
+          "LOG-006",
+          "LOG-007",
+          "LOG-008",
+          "LOG-009",
+          "LOG-010",
+          "LOG-011",
+          "LOG-012",
+          "LOG-013",
+          "LOG-014",
+          "LOG-015",
+          "LOG-016",
+          "LOG-017",
+          "LOG-018",
+          "LOG-019",
+          "LOG-020"
+        ],
+        "answer": "Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning. [LOG-001]\nQuarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. [LOG-002]\nReconcile queued scans; recount the bin with two operators and post an approved inventory adjustment. [LOG-003]\nAgree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. [LOG-004]\nAsk the licensed broker to verify the correct classification; align invoice and declaration before resubmission. [LOG-005]\nSegregate damaged cartons; inspect contents; add no-stack handling labels and verify carrier loading plan. [LOG-006]\nRemove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval. [LOG-007]\nAdd route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. [LOG-008]\nEnforce item barcode verification; separate look-alike SKUs and conduct targeted picker training. [LOG-009]\nHold the batch; request the traceable material certificate and require document validation before goods receipt release. [LOG-010]\nReconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nGenerate a complete packing list; validate carton counts and weights with shipping records before broker submission. [LOG-012]\nReview lead-time variability; update approved reorder point and safety stock; raise replenishment exception. [LOG-013]\nVerify departure with the carrier; publish a timestamped ETA range and notify downstream appointment owners. [LOG-014]\nCap appointments by available dock doors; stagger arrival windows and reserve urgent capacity. [LOG-015]\nDefine OTIF against committed receipt date and full ordered quantity; reconcile the scorecard to receiving events. [LOG-016]\nCorrect currency using the approved purchase order; obtain broker review and reissue the consistent document set. [LOG-017]\nReverse the duplicate receipt through approval; enforce unique receipt event identifiers and reconcile the physical count. [LOG-018]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]\nObtain signed proof of delivery; reconcile receiving confirmation and enable retry with duplicate protection. [LOG-020]",
+        "reference": "Add route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips.",
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "precision": 0.05,
+        "recall": 1.0,
+        "f1": 0.09523809523809523,
+        "mrr": 0.125,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.5740740002693201,
+        "retrieved_chunk_words": 1536,
+        "estimated_context_words": 1536
+      },
+      {
+        "query_id": "Q09",
+        "question": "How can warehouse prevent picking the wrong look-alike variant?",
+        "expected": [
+          "LOG-009"
+        ],
+        "retrieved": [
+          "LOG-001",
+          "LOG-002",
+          "LOG-003",
+          "LOG-004",
+          "LOG-005",
+          "LOG-006",
+          "LOG-007",
+          "LOG-008",
+          "LOG-009",
+          "LOG-010",
+          "LOG-011",
+          "LOG-012",
+          "LOG-013",
+          "LOG-014",
+          "LOG-015",
+          "LOG-016",
+          "LOG-017",
+          "LOG-018",
+          "LOG-019",
+          "LOG-020"
+        ],
+        "answer": "Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning. [LOG-001]\nQuarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. [LOG-002]\nReconcile queued scans; recount the bin with two operators and post an approved inventory adjustment. [LOG-003]\nAgree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. [LOG-004]\nAsk the licensed broker to verify the correct classification; align invoice and declaration before resubmission. [LOG-005]\nSegregate damaged cartons; inspect contents; add no-stack handling labels and verify carrier loading plan. [LOG-006]\nRemove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval. [LOG-007]\nAdd route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. [LOG-008]\nEnforce item barcode verification; separate look-alike SKUs and conduct targeted picker training. [LOG-009]\nHold the batch; request the traceable material certificate and require document validation before goods receipt release. [LOG-010]\nReconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nGenerate a complete packing list; validate carton counts and weights with shipping records before broker submission. [LOG-012]\nReview lead-time variability; update approved reorder point and safety stock; raise replenishment exception. [LOG-013]\nVerify departure with the carrier; publish a timestamped ETA range and notify downstream appointment owners. [LOG-014]\nCap appointments by available dock doors; stagger arrival windows and reserve urgent capacity. [LOG-015]\nDefine OTIF against committed receipt date and full ordered quantity; reconcile the scorecard to receiving events. [LOG-016]\nCorrect currency using the approved purchase order; obtain broker review and reissue the consistent document set. [LOG-017]\nReverse the duplicate receipt through approval; enforce unique receipt event identifiers and reconcile the physical count. [LOG-018]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]\nObtain signed proof of delivery; reconcile receiving confirmation and enable retry with duplicate protection. [LOG-020]",
+        "reference": "Enforce item barcode verification; separate look-alike SKUs and conduct targeted picker training.",
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "precision": 0.05,
+        "recall": 1.0,
+        "f1": 0.09523809523809523,
+        "mrr": 0.1111111111111111,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.451329000043188,
+        "retrieved_chunk_words": 1536,
+        "estimated_context_words": 1536
+      },
+      {
+        "query_id": "Q10",
+        "question": "What should happen if an alloy shipment has no material certificate?",
+        "expected": [
+          "LOG-010"
+        ],
+        "retrieved": [
+          "LOG-001",
+          "LOG-002",
+          "LOG-003",
+          "LOG-004",
+          "LOG-005",
+          "LOG-006",
+          "LOG-007",
+          "LOG-008",
+          "LOG-009",
+          "LOG-010",
+          "LOG-011",
+          "LOG-012",
+          "LOG-013",
+          "LOG-014",
+          "LOG-015",
+          "LOG-016",
+          "LOG-017",
+          "LOG-018",
+          "LOG-019",
+          "LOG-020"
+        ],
+        "answer": "Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning. [LOG-001]\nQuarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. [LOG-002]\nReconcile queued scans; recount the bin with two operators and post an approved inventory adjustment. [LOG-003]\nAgree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. [LOG-004]\nAsk the licensed broker to verify the correct classification; align invoice and declaration before resubmission. [LOG-005]\nSegregate damaged cartons; inspect contents; add no-stack handling labels and verify carrier loading plan. [LOG-006]\nRemove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval. [LOG-007]\nAdd route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. [LOG-008]\nEnforce item barcode verification; separate look-alike SKUs and conduct targeted picker training. [LOG-009]\nHold the batch; request the traceable material certificate and require document validation before goods receipt release. [LOG-010]\nReconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nGenerate a complete packing list; validate carton counts and weights with shipping records before broker submission. [LOG-012]\nReview lead-time variability; update approved reorder point and safety stock; raise replenishment exception. [LOG-013]\nVerify departure with the carrier; publish a timestamped ETA range and notify downstream appointment owners. [LOG-014]\nCap appointments by available dock doors; stagger arrival windows and reserve urgent capacity. [LOG-015]\nDefine OTIF against committed receipt date and full ordered quantity; reconcile the scorecard to receiving events. [LOG-016]\nCorrect currency using the approved purchase order; obtain broker review and reissue the consistent document set. [LOG-017]\nReverse the duplicate receipt through approval; enforce unique receipt event identifiers and reconcile the physical count. [LOG-018]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]\nObtain signed proof of delivery; reconcile receiving confirmation and enable retry with duplicate protection. [LOG-020]",
+        "reference": "Hold the batch; request the traceable material certificate and require document validation before goods receipt release.",
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "precision": 0.05,
+        "recall": 1.0,
+        "f1": 0.09523809523809523,
+        "mrr": 0.1,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.3627559999586083,
+        "retrieved_chunk_words": 1536,
+        "estimated_context_words": 1536
+      },
+      {
+        "query_id": "Q11",
+        "question": "What controls address temperature excursions and reefer power interruption during handoff?",
+        "expected": [
+          "LOG-002",
+          "LOG-011"
+        ],
+        "retrieved": [
+          "LOG-001",
+          "LOG-002",
+          "LOG-003",
+          "LOG-004",
+          "LOG-005",
+          "LOG-006",
+          "LOG-007",
+          "LOG-008",
+          "LOG-009",
+          "LOG-010",
+          "LOG-011",
+          "LOG-012",
+          "LOG-013",
+          "LOG-014",
+          "LOG-015",
+          "LOG-016",
+          "LOG-017",
+          "LOG-018",
+          "LOG-019",
+          "LOG-020"
+        ],
+        "answer": "Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning. [LOG-001]\nQuarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. [LOG-002]\nReconcile queued scans; recount the bin with two operators and post an approved inventory adjustment. [LOG-003]\nAgree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. [LOG-004]\nAsk the licensed broker to verify the correct classification; align invoice and declaration before resubmission. [LOG-005]\nSegregate damaged cartons; inspect contents; add no-stack handling labels and verify carrier loading plan. [LOG-006]\nRemove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval. [LOG-007]\nAdd route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. [LOG-008]\nEnforce item barcode verification; separate look-alike SKUs and conduct targeted picker training. [LOG-009]\nHold the batch; request the traceable material certificate and require document validation before goods receipt release. [LOG-010]\nReconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nGenerate a complete packing list; validate carton counts and weights with shipping records before broker submission. [LOG-012]\nReview lead-time variability; update approved reorder point and safety stock; raise replenishment exception. [LOG-013]\nVerify departure with the carrier; publish a timestamped ETA range and notify downstream appointment owners. [LOG-014]\nCap appointments by available dock doors; stagger arrival windows and reserve urgent capacity. [LOG-015]\nDefine OTIF against committed receipt date and full ordered quantity; reconcile the scorecard to receiving events. [LOG-016]\nCorrect currency using the approved purchase order; obtain broker review and reissue the consistent document set. [LOG-017]\nReverse the duplicate receipt through approval; enforce unique receipt event identifiers and reconcile the physical count. [LOG-018]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]\nObtain signed proof of delivery; reconcile receiving confirmation and enable retry with duplicate protection. [LOG-020]",
+        "reference": "Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist.",
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "precision": 0.1,
+        "recall": 1.0,
+        "f1": 0.18181818181818182,
+        "mrr": 0.5,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.42252599996572826,
+        "retrieved_chunk_words": 1536,
+        "estimated_context_words": 1536
+      },
+      {
+        "query_id": "Q12",
+        "question": "What documentation is needed when tariff classification and packing list are both incorrect?",
+        "expected": [
+          "LOG-005",
+          "LOG-012"
+        ],
+        "retrieved": [
+          "LOG-001",
+          "LOG-002",
+          "LOG-003",
+          "LOG-004",
+          "LOG-005",
+          "LOG-006",
+          "LOG-007",
+          "LOG-008",
+          "LOG-009",
+          "LOG-010",
+          "LOG-011",
+          "LOG-012",
+          "LOG-013",
+          "LOG-014",
+          "LOG-015",
+          "LOG-016",
+          "LOG-017",
+          "LOG-018",
+          "LOG-019",
+          "LOG-020"
+        ],
+        "answer": "Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning. [LOG-001]\nQuarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. [LOG-002]\nReconcile queued scans; recount the bin with two operators and post an approved inventory adjustment. [LOG-003]\nAgree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. [LOG-004]\nAsk the licensed broker to verify the correct classification; align invoice and declaration before resubmission. [LOG-005]\nSegregate damaged cartons; inspect contents; add no-stack handling labels and verify carrier loading plan. [LOG-006]\nRemove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval. [LOG-007]\nAdd route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. [LOG-008]\nEnforce item barcode verification; separate look-alike SKUs and conduct targeted picker training. [LOG-009]\nHold the batch; request the traceable material certificate and require document validation before goods receipt release. [LOG-010]\nReconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nGenerate a complete packing list; validate carton counts and weights with shipping records before broker submission. [LOG-012]\nReview lead-time variability; update approved reorder point and safety stock; raise replenishment exception. [LOG-013]\nVerify departure with the carrier; publish a timestamped ETA range and notify downstream appointment owners. [LOG-014]\nCap appointments by available dock doors; stagger arrival windows and reserve urgent capacity. [LOG-015]\nDefine OTIF against committed receipt date and full ordered quantity; reconcile the scorecard to receiving events. [LOG-016]\nCorrect currency using the approved purchase order; obtain broker review and reissue the consistent document set. [LOG-017]\nReverse the duplicate receipt through approval; enforce unique receipt event identifiers and reconcile the physical count. [LOG-018]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]\nObtain signed proof of delivery; reconcile receiving confirmation and enable retry with duplicate protection. [LOG-020]",
+        "reference": "Ask the licensed broker to verify the correct classification; align invoice and declaration before resubmission. Generate a complete packing list; validate carton counts and weights with shipping records before broker submission.",
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "precision": 0.1,
+        "recall": 1.0,
+        "f1": 0.18181818181818182,
+        "mrr": 0.2,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.4145230000176525,
+        "retrieved_chunk_words": 1536,
+        "estimated_context_words": 1536
+      },
+      {
+        "query_id": "Q13",
+        "question": "How can we manage low stock from lead-time increases and forecast bias?",
+        "expected": [
+          "LOG-007",
+          "LOG-013"
+        ],
+        "retrieved": [
+          "LOG-001",
+          "LOG-002",
+          "LOG-003",
+          "LOG-004",
+          "LOG-005",
+          "LOG-006",
+          "LOG-007",
+          "LOG-008",
+          "LOG-009",
+          "LOG-010",
+          "LOG-011",
+          "LOG-012",
+          "LOG-013",
+          "LOG-014",
+          "LOG-015",
+          "LOG-016",
+          "LOG-017",
+          "LOG-018",
+          "LOG-019",
+          "LOG-020"
+        ],
+        "answer": "Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning. [LOG-001]\nQuarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. [LOG-002]\nReconcile queued scans; recount the bin with two operators and post an approved inventory adjustment. [LOG-003]\nAgree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. [LOG-004]\nAsk the licensed broker to verify the correct classification; align invoice and declaration before resubmission. [LOG-005]\nSegregate damaged cartons; inspect contents; add no-stack handling labels and verify carrier loading plan. [LOG-006]\nRemove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval. [LOG-007]\nAdd route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. [LOG-008]\nEnforce item barcode verification; separate look-alike SKUs and conduct targeted picker training. [LOG-009]\nHold the batch; request the traceable material certificate and require document validation before goods receipt release. [LOG-010]\nReconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nGenerate a complete packing list; validate carton counts and weights with shipping records before broker submission. [LOG-012]\nReview lead-time variability; update approved reorder point and safety stock; raise replenishment exception. [LOG-013]\nVerify departure with the carrier; publish a timestamped ETA range and notify downstream appointment owners. [LOG-014]\nCap appointments by available dock doors; stagger arrival windows and reserve urgent capacity. [LOG-015]\nDefine OTIF against committed receipt date and full ordered quantity; reconcile the scorecard to receiving events. [LOG-016]\nCorrect currency using the approved purchase order; obtain broker review and reissue the consistent document set. [LOG-017]\nReverse the duplicate receipt through approval; enforce unique receipt event identifiers and reconcile the physical count. [LOG-018]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]\nObtain signed proof of delivery; reconcile receiving confirmation and enable retry with duplicate protection. [LOG-020]",
+        "reference": "Remove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval. Review lead-time variability; update approved reorder point and safety stock; raise replenishment exception.",
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "precision": 0.1,
+        "recall": 1.0,
+        "f1": 0.18181818181818182,
+        "mrr": 0.14285714285714285,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.3642990000116697,
+        "retrieved_chunk_words": 1536,
+        "estimated_context_words": 1536
+      },
+      {
+        "query_id": "Q14",
+        "question": "How do we improve supplier delivery recovery and OTIF reporting?",
+        "expected": [
+          "LOG-004",
+          "LOG-016"
+        ],
+        "retrieved": [
+          "LOG-001",
+          "LOG-002",
+          "LOG-003",
+          "LOG-004",
+          "LOG-005",
+          "LOG-006",
+          "LOG-007",
+          "LOG-008",
+          "LOG-009",
+          "LOG-010",
+          "LOG-011",
+          "LOG-012",
+          "LOG-013",
+          "LOG-014",
+          "LOG-015",
+          "LOG-016",
+          "LOG-017",
+          "LOG-018",
+          "LOG-019",
+          "LOG-020"
+        ],
+        "answer": "Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning. [LOG-001]\nQuarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. [LOG-002]\nReconcile queued scans; recount the bin with two operators and post an approved inventory adjustment. [LOG-003]\nAgree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. [LOG-004]\nAsk the licensed broker to verify the correct classification; align invoice and declaration before resubmission. [LOG-005]\nSegregate damaged cartons; inspect contents; add no-stack handling labels and verify carrier loading plan. [LOG-006]\nRemove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval. [LOG-007]\nAdd route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. [LOG-008]\nEnforce item barcode verification; separate look-alike SKUs and conduct targeted picker training. [LOG-009]\nHold the batch; request the traceable material certificate and require document validation before goods receipt release. [LOG-010]\nReconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nGenerate a complete packing list; validate carton counts and weights with shipping records before broker submission. [LOG-012]\nReview lead-time variability; update approved reorder point and safety stock; raise replenishment exception. [LOG-013]\nVerify departure with the carrier; publish a timestamped ETA range and notify downstream appointment owners. [LOG-014]\nCap appointments by available dock doors; stagger arrival windows and reserve urgent capacity. [LOG-015]\nDefine OTIF against committed receipt date and full ordered quantity; reconcile the scorecard to receiving events. [LOG-016]\nCorrect currency using the approved purchase order; obtain broker review and reissue the consistent document set. [LOG-017]\nReverse the duplicate receipt through approval; enforce unique receipt event identifiers and reconcile the physical count. [LOG-018]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]\nObtain signed proof of delivery; reconcile receiving confirmation and enable retry with duplicate protection. [LOG-020]",
+        "reference": "Agree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. Define OTIF against committed receipt date and full ordered quantity; reconcile the scorecard to receiving events.",
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "precision": 0.1,
+        "recall": 1.0,
+        "f1": 0.18181818181818182,
+        "mrr": 0.25,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.61907200006317,
+        "retrieved_chunk_words": 1536,
+        "estimated_context_words": 1536
+      },
+      {
+        "query_id": "Q15",
+        "question": "How should a hub handle late trucks and overlapping dock appointments?",
+        "expected": [
+          "LOG-008",
+          "LOG-015"
+        ],
+        "retrieved": [
+          "LOG-001",
+          "LOG-002",
+          "LOG-003",
+          "LOG-004",
+          "LOG-005",
+          "LOG-006",
+          "LOG-007",
+          "LOG-008",
+          "LOG-009",
+          "LOG-010",
+          "LOG-011",
+          "LOG-012",
+          "LOG-013",
+          "LOG-014",
+          "LOG-015",
+          "LOG-016",
+          "LOG-017",
+          "LOG-018",
+          "LOG-019",
+          "LOG-020"
+        ],
+        "answer": "Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning. [LOG-001]\nQuarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. [LOG-002]\nReconcile queued scans; recount the bin with two operators and post an approved inventory adjustment. [LOG-003]\nAgree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. [LOG-004]\nAsk the licensed broker to verify the correct classification; align invoice and declaration before resubmission. [LOG-005]\nSegregate damaged cartons; inspect contents; add no-stack handling labels and verify carrier loading plan. [LOG-006]\nRemove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval. [LOG-007]\nAdd route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. [LOG-008]\nEnforce item barcode verification; separate look-alike SKUs and conduct targeted picker training. [LOG-009]\nHold the batch; request the traceable material certificate and require document validation before goods receipt release. [LOG-010]\nReconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nGenerate a complete packing list; validate carton counts and weights with shipping records before broker submission. [LOG-012]\nReview lead-time variability; update approved reorder point and safety stock; raise replenishment exception. [LOG-013]\nVerify departure with the carrier; publish a timestamped ETA range and notify downstream appointment owners. [LOG-014]\nCap appointments by available dock doors; stagger arrival windows and reserve urgent capacity. [LOG-015]\nDefine OTIF against committed receipt date and full ordered quantity; reconcile the scorecard to receiving events. [LOG-016]\nCorrect currency using the approved purchase order; obtain broker review and reissue the consistent document set. [LOG-017]\nReverse the duplicate receipt through approval; enforce unique receipt event identifiers and reconcile the physical count. [LOG-018]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]\nObtain signed proof of delivery; reconcile receiving confirmation and enable retry with duplicate protection. [LOG-020]",
+        "reference": "Add route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. Cap appointments by available dock doors; stagger arrival windows and reserve urgent capacity.",
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "precision": 0.1,
+        "recall": 1.0,
+        "f1": 0.18181818181818182,
+        "mrr": 0.125,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.6002529999022954,
+        "retrieved_chunk_words": 1536,
+        "estimated_context_words": 1536
+      }
+    ],
+    "tree": [
+      {
+        "query_id": "Q01",
+        "question": "What should planning do when a container misses its ocean vessel cutoff?",
+        "expected": [
+          "LOG-001"
+        ],
+        "retrieved": [
+          "LOG-001"
+        ],
+        "answer": "Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning. [LOG-001]",
+        "reference": "Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning.",
+        "scores": [
+          0.239806
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.37537500020334846,
+        "retrieved_chunk_words": 89,
+        "estimated_context_words": 89
+      },
+      {
+        "query_id": "Q02",
+        "question": "A refrigerated food shipment went above the temperature limit and its door was open; what next?",
+        "expected": [
+          "LOG-002"
+        ],
+        "retrieved": [
+          "LOG-002",
+          "LOG-011",
+          "LOG-019"
+        ],
+        "answer": "Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. [LOG-002]\nReconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]",
+        "reference": "Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff.",
+        "scores": [
+          0.293106,
+          0.138356,
+          0.069946
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.3741829996215529,
+        "retrieved_chunk_words": 235,
+        "estimated_context_words": 235
+      },
+      {
+        "query_id": "Q03",
+        "question": "How do we resolve a physical count discrepancy from queued mobile picks?",
+        "expected": [
+          "LOG-003"
+        ],
+        "retrieved": [
+          "LOG-003",
+          "LOG-018",
+          "LOG-017"
+        ],
+        "answer": "Reconcile queued scans; recount the bin with two operators and post an approved inventory adjustment. [LOG-003]\nReverse the duplicate receipt through approval; enforce unique receipt event identifiers and reconcile the physical count. [LOG-018]\nCorrect currency using the approved purchase order; obtain broker review and reissue the consistent document set. [LOG-017]",
+        "reference": "Reconcile queued scans; recount the bin with two operators and post an approved inventory adjustment.",
+        "scores": [
+          0.217996,
+          0.170357,
+          0.060157
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.31807899995328626,
+        "retrieved_chunk_words": 225,
+        "estimated_context_words": 225
+      },
+      {
+        "query_id": "Q04",
+        "question": "A vendor missed its quantity commitment because a press failed. What recovery is documented?",
+        "expected": [
+          "LOG-004"
+        ],
+        "retrieved": [
+          "LOG-004",
+          "LOG-008"
+        ],
+        "answer": "Agree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. [LOG-004]\nAdd route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. [LOG-008]",
+        "reference": "Agree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly.",
+        "scores": [
+          0.141341,
+          0.078909
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.4938629999742261,
+        "retrieved_chunk_words": 159,
+        "estimated_context_words": 159
+      },
+      {
+        "query_id": "Q05",
+        "question": "The import broker reports different tariff codes on invoice and entry. How should it be resolved?",
+        "expected": [
+          "LOG-005"
+        ],
+        "retrieved": [
+          "LOG-005",
+          "LOG-017",
+          "LOG-012"
+        ],
+        "answer": "Ask the licensed broker to verify the correct classification; align invoice and declaration before resubmission. [LOG-005]\nCorrect currency using the approved purchase order; obtain broker review and reissue the consistent document set. [LOG-017]\nGenerate a complete packing list; validate carton counts and weights with shipping records before broker submission. [LOG-012]",
+        "reference": "Ask the licensed broker to verify the correct classification; align invoice and declaration before resubmission.",
+        "scores": [
+          0.412977,
+          0.113687,
+          0.09611
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.3298359997643274,
+        "retrieved_chunk_words": 227,
+        "estimated_context_words": 227
+      },
+      {
+        "query_id": "Q06",
+        "question": "What should we do about crushed cartons caused by stacking?",
+        "expected": [
+          "LOG-006"
+        ],
+        "retrieved": [
+          "LOG-006",
+          "LOG-019"
+        ],
+        "answer": "Segregate damaged cartons; inspect contents; add no-stack handling labels and verify carrier loading plan. [LOG-006]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]",
+        "reference": "Segregate damaged cartons; inspect contents; add no-stack handling labels and verify carrier loading plan.",
+        "scores": [
+          0.338482,
+          0.154645
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.2957450001304096,
+        "retrieved_chunk_words": 148,
+        "estimated_context_words": 148
+      },
+      {
+        "query_id": "Q07",
+        "question": "How do we correct demand forecast bias after a promotion?",
+        "expected": [
+          "LOG-007"
+        ],
+        "retrieved": [
+          "LOG-007"
+        ],
+        "answer": "Remove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval. [LOG-007]",
+        "reference": "Remove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval.",
+        "scores": [
+          0.287534
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.3538320002007822,
+        "retrieved_chunk_words": 76,
+        "estimated_context_words": 76
+      },
+      {
+        "query_id": "Q08",
+        "question": "A truck missed its dock appointment due to traffic. What is the response?",
+        "expected": [
+          "LOG-008"
+        ],
+        "retrieved": [
+          "LOG-008",
+          "LOG-015",
+          "LOG-001"
+        ],
+        "answer": "Add route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. [LOG-008]\nCap appointments by available dock doors; stagger arrival windows and reserve urgent capacity. [LOG-015]\nRebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning. [LOG-001]",
+        "reference": "Add route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips.",
+        "scores": [
+          0.306237,
+          0.117704,
+          0.095752
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.30899500006853486,
+        "retrieved_chunk_words": 236,
+        "estimated_context_words": 236
+      },
+      {
+        "query_id": "Q09",
+        "question": "How can warehouse prevent picking the wrong look-alike variant?",
+        "expected": [
+          "LOG-009"
+        ],
+        "retrieved": [
+          "LOG-009"
+        ],
+        "answer": "Enforce item barcode verification; separate look-alike SKUs and conduct targeted picker training. [LOG-009]",
+        "reference": "Enforce item barcode verification; separate look-alike SKUs and conduct targeted picker training.",
+        "scores": [
+          0.25489
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.3102769996985444,
+        "retrieved_chunk_words": 70,
+        "estimated_context_words": 70
+      },
+      {
+        "query_id": "Q10",
+        "question": "What should happen if an alloy shipment has no material certificate?",
+        "expected": [
+          "LOG-010"
+        ],
+        "retrieved": [
+          "LOG-010",
+          "LOG-011"
+        ],
+        "answer": "Hold the batch; request the traceable material certificate and require document validation before goods receipt release. [LOG-010]\nReconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]",
+        "reference": "Hold the batch; request the traceable material certificate and require document validation before goods receipt release.",
+        "scores": [
+          0.313819,
+          0.066376
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.3721799998857023,
+        "retrieved_chunk_words": 154,
+        "estimated_context_words": 154
+      },
+      {
+        "query_id": "Q11",
+        "question": "What controls address temperature excursions and reefer power interruption during handoff?",
+        "expected": [
+          "LOG-002",
+          "LOG-011"
+        ],
+        "retrieved": [
+          "LOG-011",
+          "LOG-002",
+          "LOG-019"
+        ],
+        "answer": "Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nQuarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. [LOG-002]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]",
+        "reference": "Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist.",
+        "scores": [
+          0.321534,
+          0.186873,
+          0.065158
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.33085799987020437,
+        "retrieved_chunk_words": 235,
+        "estimated_context_words": 235
+      },
+      {
+        "query_id": "Q12",
+        "question": "What documentation is needed when tariff classification and packing list are both incorrect?",
+        "expected": [
+          "LOG-005",
+          "LOG-012"
+        ],
+        "retrieved": [
+          "LOG-005",
+          "LOG-012"
+        ],
+        "answer": "Ask the licensed broker to verify the correct classification; align invoice and declaration before resubmission. [LOG-005]\nGenerate a complete packing list; validate carton counts and weights with shipping records before broker submission. [LOG-012]",
+        "reference": "Ask the licensed broker to verify the correct classification; align invoice and declaration before resubmission. Generate a complete packing list; validate carton counts and weights with shipping records before broker submission.",
+        "scores": [
+          0.270673,
+          0.18196
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.3633569999692554,
+        "retrieved_chunk_words": 156,
+        "estimated_context_words": 156
+      },
+      {
+        "query_id": "Q13",
+        "question": "How can we manage low stock from lead-time increases and forecast bias?",
+        "expected": [
+          "LOG-007",
+          "LOG-013"
+        ],
+        "retrieved": [
+          "LOG-013",
+          "LOG-007"
+        ],
+        "answer": "Review lead-time variability; update approved reorder point and safety stock; raise replenishment exception. [LOG-013]\nRemove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval. [LOG-007]",
+        "reference": "Remove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval. Review lead-time variability; update approved reorder point and safety stock; raise replenishment exception.",
+        "scores": [
+          0.319245,
+          0.293434
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.31300099999498343,
+        "retrieved_chunk_words": 155,
+        "estimated_context_words": 155
+      },
+      {
+        "query_id": "Q14",
+        "question": "How do we improve supplier delivery recovery and OTIF reporting?",
+        "expected": [
+          "LOG-004",
+          "LOG-016"
+        ],
+        "retrieved": [
+          "LOG-016",
+          "LOG-020",
+          "LOG-004"
+        ],
+        "answer": "Define OTIF against committed receipt date and full ordered quantity; reconcile the scorecard to receiving events. [LOG-016]\nObtain signed proof of delivery; reconcile receiving confirmation and enable retry with duplicate protection. [LOG-020]\nAgree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. [LOG-004]",
+        "reference": "Agree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. Define OTIF against committed receipt date and full ordered quantity; reconcile the scorecard to receiving events.",
+        "scores": [
+          0.237677,
+          0.162939,
+          0.161399
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.29445300015140674,
+        "retrieved_chunk_words": 228,
+        "estimated_context_words": 228
+      },
+      {
+        "query_id": "Q15",
+        "question": "How should a hub handle late trucks and overlapping dock appointments?",
+        "expected": [
+          "LOG-008",
+          "LOG-015"
+        ],
+        "retrieved": [
+          "LOG-008",
+          "LOG-015"
+        ],
+        "answer": "Add route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. [LOG-008]\nCap appointments by available dock doors; stagger arrival windows and reserve urgent capacity. [LOG-015]",
+        "reference": "Add route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. Cap appointments by available dock doors; stagger arrival windows and reserve urgent capacity.",
+        "scores": [
+          0.186602,
+          0.117028
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.3178179999849817,
+        "retrieved_chunk_words": 147,
+        "estimated_context_words": 147
+      }
+    ],
+    "keyword": [
+      {
+        "query_id": "Q01",
+        "question": "What should planning do when a container misses its ocean vessel cutoff?",
+        "expected": [
+          "LOG-001"
+        ],
+        "retrieved": [
+          "LOG-001",
+          "LOG-002",
+          "LOG-004"
+        ],
+        "answer": "Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning. [LOG-001]\nQuarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. [LOG-002]\nAgree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. [LOG-004]",
+        "reference": "Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning.",
+        "scores": [
+          0.666667,
+          0.222222,
+          0.222222
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 3.3545969999977387,
+        "retrieved_chunk_words": 260,
+        "estimated_context_words": 260
+      },
+      {
+        "query_id": "Q02",
+        "question": "A refrigerated food shipment went above the temperature limit and its door was open; what next?",
+        "expected": [
+          "LOG-002"
+        ],
+        "retrieved": [
+          "LOG-002",
+          "LOG-011",
+          "LOG-015"
+        ],
+        "answer": "Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. [LOG-002]\nReconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nCap appointments by available dock doors; stagger arrival windows and reserve urgent capacity. [LOG-015]",
+        "reference": "Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff.",
+        "scores": [
+          0.769231,
+          0.384615,
+          0.307692
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 3.5717640002985718,
+        "retrieved_chunk_words": 237,
+        "estimated_context_words": 237
+      },
+      {
+        "query_id": "Q03",
+        "question": "How do we resolve a physical count discrepancy from queued mobile picks?",
+        "expected": [
+          "LOG-003"
+        ],
+        "retrieved": [
+          "LOG-003",
+          "LOG-017",
+          "LOG-018"
+        ],
+        "answer": "Reconcile queued scans; recount the bin with two operators and post an approved inventory adjustment. [LOG-003]\nCorrect currency using the approved purchase order; obtain broker review and reissue the consistent document set. [LOG-017]\nReverse the duplicate receipt through approval; enforce unique receipt event identifiers and reconcile the physical count. [LOG-018]",
+        "reference": "Reconcile queued scans; recount the bin with two operators and post an approved inventory adjustment.",
+        "scores": [
+          0.555556,
+          0.222222,
+          0.222222
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 3.4478669999771228,
+        "retrieved_chunk_words": 225,
+        "estimated_context_words": 225
+      },
+      {
+        "query_id": "Q04",
+        "question": "A vendor missed its quantity commitment because a press failed. What recovery is documented?",
+        "expected": [
+          "LOG-004"
+        ],
+        "retrieved": [
+          "LOG-004",
+          "LOG-008",
+          "LOG-001"
+        ],
+        "answer": "Agree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. [LOG-004]\nAdd route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. [LOG-008]\nRebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning. [LOG-001]",
+        "reference": "Agree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly.",
+        "scores": [
+          0.4,
+          0.3,
+          0.2
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 3.5109619998365815,
+        "retrieved_chunk_words": 248,
+        "estimated_context_words": 248
+      },
+      {
+        "query_id": "Q05",
+        "question": "The import broker reports different tariff codes on invoice and entry. How should it be resolved?",
+        "expected": [
+          "LOG-005"
+        ],
+        "retrieved": [
+          "LOG-005",
+          "LOG-012",
+          "LOG-017"
+        ],
+        "answer": "Ask the licensed broker to verify the correct classification; align invoice and declaration before resubmission. [LOG-005]\nGenerate a complete packing list; validate carton counts and weights with shipping records before broker submission. [LOG-012]\nCorrect currency using the approved purchase order; obtain broker review and reissue the consistent document set. [LOG-017]",
+        "reference": "Ask the licensed broker to verify the correct classification; align invoice and declaration before resubmission.",
+        "scores": [
+          0.7,
+          0.3,
+          0.2
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 4.2541799998616625,
+        "retrieved_chunk_words": 227,
+        "estimated_context_words": 227
+      },
+      {
+        "query_id": "Q06",
+        "question": "What should we do about crushed cartons caused by stacking?",
+        "expected": [
+          "LOG-006"
+        ],
+        "retrieved": [
+          "LOG-006",
+          "LOG-019",
+          "LOG-012"
+        ],
+        "answer": "Segregate damaged cartons; inspect contents; add no-stack handling labels and verify carrier loading plan. [LOG-006]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]\nGenerate a complete packing list; validate carton counts and weights with shipping records before broker submission. [LOG-012]",
+        "reference": "Segregate damaged cartons; inspect contents; add no-stack handling labels and verify carrier loading plan.",
+        "scores": [
+          0.8,
+          0.4,
+          0.2
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 3.6061859996152634,
+        "retrieved_chunk_words": 224,
+        "estimated_context_words": 224
+      },
+      {
+        "query_id": "Q07",
+        "question": "How do we correct demand forecast bias after a promotion?",
+        "expected": [
+          "LOG-007"
+        ],
+        "retrieved": [
+          "LOG-007",
+          "LOG-005",
+          "LOG-017"
+        ],
+        "answer": "Remove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval. [LOG-007]\nAsk the licensed broker to verify the correct classification; align invoice and declaration before resubmission. [LOG-005]\nCorrect currency using the approved purchase order; obtain broker review and reissue the consistent document set. [LOG-017]",
+        "reference": "Remove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval.",
+        "scores": [
+          0.8,
+          0.2,
+          0.2
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 3.577363000204059,
+        "retrieved_chunk_words": 227,
+        "estimated_context_words": 227
+      },
+      {
+        "query_id": "Q08",
+        "question": "A truck missed its dock appointment due to traffic. What is the response?",
+        "expected": [
+          "LOG-008"
+        ],
+        "retrieved": [
+          "LOG-008",
+          "LOG-001",
+          "LOG-015"
+        ],
+        "answer": "Add route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. [LOG-008]\nRebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning. [LOG-001]\nCap appointments by available dock doors; stagger arrival windows and reserve urgent capacity. [LOG-015]",
+        "reference": "Add route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips.",
+        "scores": [
+          0.666667,
+          0.333333,
+          0.333333
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 3.5589249996519357,
+        "retrieved_chunk_words": 236,
+        "estimated_context_words": 236
+      },
+      {
+        "query_id": "Q09",
+        "question": "How can warehouse prevent picking the wrong look-alike variant?",
+        "expected": [
+          "LOG-009"
+        ],
+        "retrieved": [
+          "LOG-009",
+          "LOG-003",
+          "LOG-006"
+        ],
+        "answer": "Enforce item barcode verification; separate look-alike SKUs and conduct targeted picker training. [LOG-009]\nReconcile queued scans; recount the bin with two operators and post an approved inventory adjustment. [LOG-003]\nSegregate damaged cartons; inspect contents; add no-stack handling labels and verify carrier loading plan. [LOG-006]",
+        "reference": "Enforce item barcode verification; separate look-alike SKUs and conduct targeted picker training.",
+        "scores": [
+          0.714286,
+          0.142857,
+          0.142857
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 3.4340870001869916,
+        "retrieved_chunk_words": 225,
+        "estimated_context_words": 225
+      },
+      {
+        "query_id": "Q10",
+        "question": "What should happen if an alloy shipment has no material certificate?",
+        "expected": [
+          "LOG-010"
+        ],
+        "retrieved": [
+          "LOG-010",
+          "LOG-011",
+          "LOG-004"
+        ],
+        "answer": "Hold the batch; request the traceable material certificate and require document validation before goods receipt release. [LOG-010]\nReconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nAgree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. [LOG-004]",
+        "reference": "Hold the batch; request the traceable material certificate and require document validation before goods receipt release.",
+        "scores": [
+          0.625,
+          0.375,
+          0.25
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 3.3613870000408497,
+        "retrieved_chunk_words": 237,
+        "estimated_context_words": 237
+      },
+      {
+        "query_id": "Q11",
+        "question": "What controls address temperature excursions and reefer power interruption during handoff?",
+        "expected": [
+          "LOG-002",
+          "LOG-011"
+        ],
+        "retrieved": [
+          "LOG-011",
+          "LOG-002",
+          "LOG-019"
+        ],
+        "answer": "Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nQuarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. [LOG-002]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]",
+        "reference": "Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist.",
+        "scores": [
+          0.5,
+          0.4,
+          0.2
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 3.448797999681119,
+        "retrieved_chunk_words": 235,
+        "estimated_context_words": 235
+      },
+      {
+        "query_id": "Q12",
+        "question": "What documentation is needed when tariff classification and packing list are both incorrect?",
+        "expected": [
+          "LOG-005",
+          "LOG-012"
+        ],
+        "retrieved": [
+          "LOG-005",
+          "LOG-012",
+          "LOG-001"
+        ],
+        "answer": "Ask the licensed broker to verify the correct classification; align invoice and declaration before resubmission. [LOG-005]\nGenerate a complete packing list; validate carton counts and weights with shipping records before broker submission. [LOG-012]\nRebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning. [LOG-001]",
+        "reference": "Ask the licensed broker to verify the correct classification; align invoice and declaration before resubmission. Generate a complete packing list; validate carton counts and weights with shipping records before broker submission.",
+        "scores": [
+          0.444444,
+          0.333333,
+          0.111111
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 3.3706210001582804,
+        "retrieved_chunk_words": 245,
+        "estimated_context_words": 245
+      },
+      {
+        "query_id": "Q13",
+        "question": "How can we manage low stock from lead-time increases and forecast bias?",
+        "expected": [
+          "LOG-007",
+          "LOG-013"
+        ],
+        "retrieved": [
+          "LOG-013",
+          "LOG-007",
+          "LOG-003"
+        ],
+        "answer": "Review lead-time variability; update approved reorder point and safety stock; raise replenishment exception. [LOG-013]\nRemove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval. [LOG-007]\nReconcile queued scans; recount the bin with two operators and post an approved inventory adjustment. [LOG-003]",
+        "reference": "Remove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval. Review lead-time variability; update approved reorder point and safety stock; raise replenishment exception.",
+        "scores": [
+          0.5,
+          0.4,
+          0.1
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 3.2939660000010917,
+        "retrieved_chunk_words": 231,
+        "estimated_context_words": 231
+      },
+      {
+        "query_id": "Q14",
+        "question": "How do we improve supplier delivery recovery and OTIF reporting?",
+        "expected": [
+          "LOG-004",
+          "LOG-016"
+        ],
+        "retrieved": [
+          "LOG-016",
+          "LOG-004",
+          "LOG-020"
+        ],
+        "answer": "Define OTIF against committed receipt date and full ordered quantity; reconcile the scorecard to receiving events. [LOG-016]\nAgree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. [LOG-004]\nObtain signed proof of delivery; reconcile receiving confirmation and enable retry with duplicate protection. [LOG-020]",
+        "reference": "Agree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. Define OTIF against committed receipt date and full ordered quantity; reconcile the scorecard to receiving events.",
+        "scores": [
+          0.714286,
+          0.571429,
+          0.428571
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 3.288007999799447,
+        "retrieved_chunk_words": 228,
+        "estimated_context_words": 228
+      },
+      {
+        "query_id": "Q15",
+        "question": "How should a hub handle late trucks and overlapping dock appointments?",
+        "expected": [
+          "LOG-008",
+          "LOG-015"
+        ],
+        "retrieved": [
+          "LOG-008",
+          "LOG-015",
+          "LOG-001"
+        ],
+        "answer": "Add route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. [LOG-008]\nCap appointments by available dock doors; stagger arrival windows and reserve urgent capacity. [LOG-015]\nRebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning. [LOG-001]",
+        "reference": "Add route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. Cap appointments by available dock doors; stagger arrival windows and reserve urgent capacity.",
+        "scores": [
+          0.571429,
+          0.428571,
+          0.285714
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 3.441437999754271,
+        "retrieved_chunk_words": 236,
+        "estimated_context_words": 236
+      }
+    ],
+    "hybrid": [
+      {
+        "query_id": "Q01",
+        "question": "What should planning do when a container misses its ocean vessel cutoff?",
+        "expected": [
+          "LOG-001"
+        ],
+        "retrieved": [
+          "LOG-001",
+          "LOG-008",
+          "LOG-004"
+        ],
+        "answer": "Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning. [LOG-001]\nAdd route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. [LOG-008]\nAgree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. [LOG-004]",
+        "reference": "Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning.",
+        "scores": [
+          0.032787,
+          0.031754,
+          0.031746
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 3.70676700003969,
+        "retrieved_chunk_words": 248,
+        "estimated_context_words": 248
+      },
+      {
+        "query_id": "Q02",
+        "question": "A refrigerated food shipment went above the temperature limit and its door was open; what next?",
+        "expected": [
+          "LOG-002"
+        ],
+        "retrieved": [
+          "LOG-002",
+          "LOG-011",
+          "LOG-015"
+        ],
+        "answer": "Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. [LOG-002]\nReconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nCap appointments by available dock doors; stagger arrival windows and reserve urgent capacity. [LOG-015]",
+        "reference": "Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff.",
+        "scores": [
+          0.032787,
+          0.032258,
+          0.031498
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 3.655098999843176,
+        "retrieved_chunk_words": 237,
+        "estimated_context_words": 237
+      },
+      {
+        "query_id": "Q03",
+        "question": "How do we resolve a physical count discrepancy from queued mobile picks?",
+        "expected": [
+          "LOG-003"
+        ],
+        "retrieved": [
+          "LOG-003",
+          "LOG-017",
+          "LOG-018"
+        ],
+        "answer": "Reconcile queued scans; recount the bin with two operators and post an approved inventory adjustment. [LOG-003]\nCorrect currency using the approved purchase order; obtain broker review and reissue the consistent document set. [LOG-017]\nReverse the duplicate receipt through approval; enforce unique receipt event identifiers and reconcile the physical count. [LOG-018]",
+        "reference": "Reconcile queued scans; recount the bin with two operators and post an approved inventory adjustment.",
+        "scores": [
+          0.032787,
+          0.032002,
+          0.032002
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 3.793567999764491,
+        "retrieved_chunk_words": 225,
+        "estimated_context_words": 225
+      },
+      {
+        "query_id": "Q04",
+        "question": "A vendor missed its quantity commitment because a press failed. What recovery is documented?",
+        "expected": [
+          "LOG-004"
+        ],
+        "retrieved": [
+          "LOG-004",
+          "LOG-008",
+          "LOG-016"
+        ],
+        "answer": "Agree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. [LOG-004]\nAdd route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. [LOG-008]\nDefine OTIF against committed receipt date and full ordered quantity; reconcile the scorecard to receiving events. [LOG-016]",
+        "reference": "Agree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly.",
+        "scores": [
+          0.032787,
+          0.032258,
+          0.030331
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 3.7927969997326727,
+        "retrieved_chunk_words": 230,
+        "estimated_context_words": 230
+      },
+      {
+        "query_id": "Q05",
+        "question": "The import broker reports different tariff codes on invoice and entry. How should it be resolved?",
+        "expected": [
+          "LOG-005"
+        ],
+        "retrieved": [
+          "LOG-005",
+          "LOG-012",
+          "LOG-017"
+        ],
+        "answer": "Ask the licensed broker to verify the correct classification; align invoice and declaration before resubmission. [LOG-005]\nGenerate a complete packing list; validate carton counts and weights with shipping records before broker submission. [LOG-012]\nCorrect currency using the approved purchase order; obtain broker review and reissue the consistent document set. [LOG-017]",
+        "reference": "Ask the licensed broker to verify the correct classification; align invoice and declaration before resubmission.",
+        "scores": [
+          0.032787,
+          0.032002,
+          0.032002
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 3.784564999932627,
+        "retrieved_chunk_words": 227,
+        "estimated_context_words": 227
+      },
+      {
+        "query_id": "Q06",
+        "question": "What should we do about crushed cartons caused by stacking?",
+        "expected": [
+          "LOG-006"
+        ],
+        "retrieved": [
+          "LOG-006",
+          "LOG-019",
+          "LOG-012"
+        ],
+        "answer": "Segregate damaged cartons; inspect contents; add no-stack handling labels and verify carrier loading plan. [LOG-006]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]\nGenerate a complete packing list; validate carton counts and weights with shipping records before broker submission. [LOG-012]",
+        "reference": "Segregate damaged cartons; inspect contents; add no-stack handling labels and verify carrier loading plan.",
+        "scores": [
+          0.032787,
+          0.032258,
+          0.031746
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 3.7995469997440523,
+        "retrieved_chunk_words": 224,
+        "estimated_context_words": 224
+      },
+      {
+        "query_id": "Q07",
+        "question": "How do we correct demand forecast bias after a promotion?",
+        "expected": [
+          "LOG-007"
+        ],
+        "retrieved": [
+          "LOG-007",
+          "LOG-005",
+          "LOG-017"
+        ],
+        "answer": "Remove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval. [LOG-007]\nAsk the licensed broker to verify the correct classification; align invoice and declaration before resubmission. [LOG-005]\nCorrect currency using the approved purchase order; obtain broker review and reissue the consistent document set. [LOG-017]",
+        "reference": "Remove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval.",
+        "scores": [
+          0.032787,
+          0.032002,
+          0.032002
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 4.048810999847774,
+        "retrieved_chunk_words": 227,
+        "estimated_context_words": 227
+      },
+      {
+        "query_id": "Q08",
+        "question": "A truck missed its dock appointment due to traffic. What is the response?",
+        "expected": [
+          "LOG-008"
+        ],
+        "retrieved": [
+          "LOG-008",
+          "LOG-001",
+          "LOG-015"
+        ],
+        "answer": "Add route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. [LOG-008]\nRebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning. [LOG-001]\nCap appointments by available dock doors; stagger arrival windows and reserve urgent capacity. [LOG-015]",
+        "reference": "Add route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips.",
+        "scores": [
+          0.032787,
+          0.032002,
+          0.032002
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 4.023211999992782,
+        "retrieved_chunk_words": 236,
+        "estimated_context_words": 236
+      },
+      {
+        "query_id": "Q09",
+        "question": "How can warehouse prevent picking the wrong look-alike variant?",
+        "expected": [
+          "LOG-009"
+        ],
+        "retrieved": [
+          "LOG-009",
+          "LOG-003",
+          "LOG-015"
+        ],
+        "answer": "Enforce item barcode verification; separate look-alike SKUs and conduct targeted picker training. [LOG-009]\nReconcile queued scans; recount the bin with two operators and post an approved inventory adjustment. [LOG-003]\nCap appointments by available dock doors; stagger arrival windows and reserve urgent capacity. [LOG-015]",
+        "reference": "Enforce item barcode verification; separate look-alike SKUs and conduct targeted picker training.",
+        "scores": [
+          0.032787,
+          0.032002,
+          0.031754
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 3.9235730000655167,
+        "retrieved_chunk_words": 217,
+        "estimated_context_words": 217
+      },
+      {
+        "query_id": "Q10",
+        "question": "What should happen if an alloy shipment has no material certificate?",
+        "expected": [
+          "LOG-010"
+        ],
+        "retrieved": [
+          "LOG-010",
+          "LOG-011",
+          "LOG-004"
+        ],
+        "answer": "Hold the batch; request the traceable material certificate and require document validation before goods receipt release. [LOG-010]\nReconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nAgree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. [LOG-004]",
+        "reference": "Hold the batch; request the traceable material certificate and require document validation before goods receipt release.",
+        "scores": [
+          0.032787,
+          0.032258,
+          0.031498
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 3.777453999646241,
+        "retrieved_chunk_words": 237,
+        "estimated_context_words": 237
+      },
+      {
+        "query_id": "Q11",
+        "question": "What controls address temperature excursions and reefer power interruption during handoff?",
+        "expected": [
+          "LOG-002",
+          "LOG-011"
+        ],
+        "retrieved": [
+          "LOG-011",
+          "LOG-002",
+          "LOG-019"
+        ],
+        "answer": "Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nQuarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. [LOG-002]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]",
+        "reference": "Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist.",
+        "scores": [
+          0.032787,
+          0.032258,
+          0.031746
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 3.9438940002582967,
+        "retrieved_chunk_words": 235,
+        "estimated_context_words": 235
+      },
+      {
+        "query_id": "Q12",
+        "question": "What documentation is needed when tariff classification and packing list are both incorrect?",
+        "expected": [
+          "LOG-005",
+          "LOG-012"
+        ],
+        "retrieved": [
+          "LOG-005",
+          "LOG-012",
+          "LOG-003"
+        ],
+        "answer": "Ask the licensed broker to verify the correct classification; align invoice and declaration before resubmission. [LOG-005]\nGenerate a complete packing list; validate carton counts and weights with shipping records before broker submission. [LOG-012]\nReconcile queued scans; recount the bin with two operators and post an approved inventory adjustment. [LOG-003]",
+        "reference": "Ask the licensed broker to verify the correct classification; align invoice and declaration before resubmission. Generate a complete packing list; validate carton counts and weights with shipping records before broker submission.",
+        "scores": [
+          0.032787,
+          0.032258,
+          0.031498
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 3.9405390002684726,
+        "retrieved_chunk_words": 232,
+        "estimated_context_words": 232
+      },
+      {
+        "query_id": "Q13",
+        "question": "How can we manage low stock from lead-time increases and forecast bias?",
+        "expected": [
+          "LOG-007",
+          "LOG-013"
+        ],
+        "retrieved": [
+          "LOG-013",
+          "LOG-007",
+          "LOG-003"
+        ],
+        "answer": "Review lead-time variability; update approved reorder point and safety stock; raise replenishment exception. [LOG-013]\nRemove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval. [LOG-007]\nReconcile queued scans; recount the bin with two operators and post an approved inventory adjustment. [LOG-003]",
+        "reference": "Remove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval. Review lead-time variability; update approved reorder point and safety stock; raise replenishment exception.",
+        "scores": [
+          0.032787,
+          0.032258,
+          0.031746
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 3.886086999955296,
+        "retrieved_chunk_words": 231,
+        "estimated_context_words": 231
+      },
+      {
+        "query_id": "Q14",
+        "question": "How do we improve supplier delivery recovery and OTIF reporting?",
+        "expected": [
+          "LOG-004",
+          "LOG-016"
+        ],
+        "retrieved": [
+          "LOG-016",
+          "LOG-004",
+          "LOG-020"
+        ],
+        "answer": "Define OTIF against committed receipt date and full ordered quantity; reconcile the scorecard to receiving events. [LOG-016]\nAgree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. [LOG-004]\nObtain signed proof of delivery; reconcile receiving confirmation and enable retry with duplicate protection. [LOG-020]",
+        "reference": "Agree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. Define OTIF against committed receipt date and full ordered quantity; reconcile the scorecard to receiving events.",
+        "scores": [
+          0.032787,
+          0.032002,
+          0.032002
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 3.948851000131981,
+        "retrieved_chunk_words": 228,
+        "estimated_context_words": 228
+      },
+      {
+        "query_id": "Q15",
+        "question": "How should a hub handle late trucks and overlapping dock appointments?",
+        "expected": [
+          "LOG-008",
+          "LOG-015"
+        ],
+        "retrieved": [
+          "LOG-008",
+          "LOG-015",
+          "LOG-001"
+        ],
+        "answer": "Add route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. [LOG-008]\nCap appointments by available dock doors; stagger arrival windows and reserve urgent capacity. [LOG-015]\nRebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning. [LOG-001]",
+        "reference": "Add route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. Cap appointments by available dock doors; stagger arrival windows and reserve urgent capacity.",
+        "scores": [
+          0.032787,
+          0.032258,
+          0.031746
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 3.766506999909325,
+        "retrieved_chunk_words": 236,
+        "estimated_context_words": 236
+      }
+    ],
+    "latent": [
+      {
+        "query_id": "Q01",
+        "question": "What should planning do when a container misses its ocean vessel cutoff?",
+        "expected": [
+          "LOG-001"
+        ],
+        "retrieved": [
+          "LOG-001",
+          "LOG-014",
+          "LOG-008"
+        ],
+        "answer": "Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning. [LOG-001]\nVerify departure with the carrier; publish a timestamped ETA range and notify downstream appointment owners. [LOG-014]\nAdd route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. [LOG-008]",
+        "reference": "Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning.",
+        "scores": [
+          0.972125,
+          0.778581,
+          0.395092
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.567703999877267,
+        "retrieved_chunk_words": 241,
+        "estimated_context_words": 241
+      },
+      {
+        "query_id": "Q02",
+        "question": "A refrigerated food shipment went above the temperature limit and its door was open; what next?",
+        "expected": [
+          "LOG-002"
+        ],
+        "retrieved": [
+          "LOG-002",
+          "LOG-011",
+          "LOG-019"
+        ],
+        "answer": "Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. [LOG-002]\nReconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]",
+        "reference": "Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff.",
+        "scores": [
+          0.968953,
+          0.842843,
+          0.655364
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.49390300000595744,
+        "retrieved_chunk_words": 235,
+        "estimated_context_words": 235
+      },
+      {
+        "query_id": "Q03",
+        "question": "How do we resolve a physical count discrepancy from queued mobile picks?",
+        "expected": [
+          "LOG-003"
+        ],
+        "retrieved": [
+          "LOG-003",
+          "LOG-018",
+          "LOG-012"
+        ],
+        "answer": "Reconcile queued scans; recount the bin with two operators and post an approved inventory adjustment. [LOG-003]\nReverse the duplicate receipt through approval; enforce unique receipt event identifiers and reconcile the physical count. [LOG-018]\nGenerate a complete packing list; validate carton counts and weights with shipping records before broker submission. [LOG-012]",
+        "reference": "Reconcile queued scans; recount the bin with two operators and post an approved inventory adjustment.",
+        "scores": [
+          0.957112,
+          0.897927,
+          0.31238
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.411169000017253,
+        "retrieved_chunk_words": 230,
+        "estimated_context_words": 230
+      },
+      {
+        "query_id": "Q04",
+        "question": "A vendor missed its quantity commitment because a press failed. What recovery is documented?",
+        "expected": [
+          "LOG-004"
+        ],
+        "retrieved": [
+          "LOG-004",
+          "LOG-015",
+          "LOG-001"
+        ],
+        "answer": "Agree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. [LOG-004]\nCap appointments by available dock doors; stagger arrival windows and reserve urgent capacity. [LOG-015]\nRebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning. [LOG-001]",
+        "reference": "Agree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly.",
+        "scores": [
+          0.873592,
+          0.432697,
+          0.40495
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.4767369996443449,
+        "retrieved_chunk_words": 243,
+        "estimated_context_words": 243
+      },
+      {
+        "query_id": "Q05",
+        "question": "The import broker reports different tariff codes on invoice and entry. How should it be resolved?",
+        "expected": [
+          "LOG-005"
+        ],
+        "retrieved": [
+          "LOG-005",
+          "LOG-012",
+          "LOG-017"
+        ],
+        "answer": "Ask the licensed broker to verify the correct classification; align invoice and declaration before resubmission. [LOG-005]\nGenerate a complete packing list; validate carton counts and weights with shipping records before broker submission. [LOG-012]\nCorrect currency using the approved purchase order; obtain broker review and reissue the consistent document set. [LOG-017]",
+        "reference": "Ask the licensed broker to verify the correct classification; align invoice and declaration before resubmission.",
+        "scores": [
+          0.984427,
+          0.791708,
+          0.720072
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.39585600006830646,
+        "retrieved_chunk_words": 227,
+        "estimated_context_words": 227
+      },
+      {
+        "query_id": "Q06",
+        "question": "What should we do about crushed cartons caused by stacking?",
+        "expected": [
+          "LOG-006"
+        ],
+        "retrieved": [
+          "LOG-006",
+          "LOG-019",
+          "LOG-012"
+        ],
+        "answer": "Segregate damaged cartons; inspect contents; add no-stack handling labels and verify carrier loading plan. [LOG-006]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]\nGenerate a complete packing list; validate carton counts and weights with shipping records before broker submission. [LOG-012]",
+        "reference": "Segregate damaged cartons; inspect contents; add no-stack handling labels and verify carrier loading plan.",
+        "scores": [
+          0.975343,
+          0.732588,
+          0.294263
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.446552000084921,
+        "retrieved_chunk_words": 224,
+        "estimated_context_words": 224
+      },
+      {
+        "query_id": "Q07",
+        "question": "How do we correct demand forecast bias after a promotion?",
+        "expected": [
+          "LOG-007"
+        ],
+        "retrieved": [
+          "LOG-007",
+          "LOG-013",
+          "LOG-014"
+        ],
+        "answer": "Remove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval. [LOG-007]\nReview lead-time variability; update approved reorder point and safety stock; raise replenishment exception. [LOG-013]\nVerify departure with the carrier; publish a timestamped ETA range and notify downstream appointment owners. [LOG-014]",
+        "reference": "Remove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval.",
+        "scores": [
+          0.978535,
+          0.398133,
+          0.310719
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.37689700002374593,
+        "retrieved_chunk_words": 231,
+        "estimated_context_words": 231
+      },
+      {
+        "query_id": "Q08",
+        "question": "A truck missed its dock appointment due to traffic. What is the response?",
+        "expected": [
+          "LOG-008"
+        ],
+        "retrieved": [
+          "LOG-008",
+          "LOG-015",
+          "LOG-001"
+        ],
+        "answer": "Add route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. [LOG-008]\nCap appointments by available dock doors; stagger arrival windows and reserve urgent capacity. [LOG-015]\nRebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning. [LOG-001]",
+        "reference": "Add route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips.",
+        "scores": [
+          0.969899,
+          0.677721,
+          0.393261
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.42330699989179266,
+        "retrieved_chunk_words": 236,
+        "estimated_context_words": 236
+      },
+      {
+        "query_id": "Q09",
+        "question": "How can warehouse prevent picking the wrong look-alike variant?",
+        "expected": [
+          "LOG-009"
+        ],
+        "retrieved": [
+          "LOG-009",
+          "LOG-006",
+          "LOG-015"
+        ],
+        "answer": "Enforce item barcode verification; separate look-alike SKUs and conduct targeted picker training. [LOG-009]\nSegregate damaged cartons; inspect contents; add no-stack handling labels and verify carrier loading plan. [LOG-006]\nCap appointments by available dock doors; stagger arrival windows and reserve urgent capacity. [LOG-015]",
+        "reference": "Enforce item barcode verification; separate look-alike SKUs and conduct targeted picker training.",
+        "scores": [
+          0.995411,
+          0.163531,
+          0.154234
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.39509399994130945,
+        "retrieved_chunk_words": 220,
+        "estimated_context_words": 220
+      },
+      {
+        "query_id": "Q10",
+        "question": "What should happen if an alloy shipment has no material certificate?",
+        "expected": [
+          "LOG-010"
+        ],
+        "retrieved": [
+          "LOG-010",
+          "LOG-001",
+          "LOG-019"
+        ],
+        "answer": "Hold the batch; request the traceable material certificate and require document validation before goods receipt release. [LOG-010]\nRebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning. [LOG-001]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]",
+        "reference": "Hold the batch; request the traceable material certificate and require document validation before goods receipt release.",
+        "scores": [
+          0.991429,
+          0.150183,
+          0.149722
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.4051700002491998,
+        "retrieved_chunk_words": 234,
+        "estimated_context_words": 234
+      },
+      {
+        "query_id": "Q11",
+        "question": "What controls address temperature excursions and reefer power interruption during handoff?",
+        "expected": [
+          "LOG-002",
+          "LOG-011"
+        ],
+        "retrieved": [
+          "LOG-011",
+          "LOG-002",
+          "LOG-019"
+        ],
+        "answer": "Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist. [LOG-011]\nQuarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. [LOG-002]\nMove cartons to controlled staging; request quality inspection and validate humidity-resistant packaging. [LOG-019]",
+        "reference": "Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist.",
+        "scores": [
+          0.962318,
+          0.882975,
+          0.52325
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.3903070000887965,
+        "retrieved_chunk_words": 235,
+        "estimated_context_words": 235
+      },
+      {
+        "query_id": "Q12",
+        "question": "What documentation is needed when tariff classification and packing list are both incorrect?",
+        "expected": [
+          "LOG-005",
+          "LOG-012"
+        ],
+        "retrieved": [
+          "LOG-005",
+          "LOG-012",
+          "LOG-017"
+        ],
+        "answer": "Ask the licensed broker to verify the correct classification; align invoice and declaration before resubmission. [LOG-005]\nGenerate a complete packing list; validate carton counts and weights with shipping records before broker submission. [LOG-012]\nCorrect currency using the approved purchase order; obtain broker review and reissue the consistent document set. [LOG-017]",
+        "reference": "Ask the licensed broker to verify the correct classification; align invoice and declaration before resubmission. Generate a complete packing list; validate carton counts and weights with shipping records before broker submission.",
+        "scores": [
+          0.949553,
+          0.890705,
+          0.605165
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.3808330002357252,
+        "retrieved_chunk_words": 227,
+        "estimated_context_words": 227
+      },
+      {
+        "query_id": "Q13",
+        "question": "How can we manage low stock from lead-time increases and forecast bias?",
+        "expected": [
+          "LOG-007",
+          "LOG-013"
+        ],
+        "retrieved": [
+          "LOG-013",
+          "LOG-007",
+          "LOG-017"
+        ],
+        "answer": "Review lead-time variability; update approved reorder point and safety stock; raise replenishment exception. [LOG-013]\nRemove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval. [LOG-007]\nCorrect currency using the approved purchase order; obtain broker review and reissue the consistent document set. [LOG-017]",
+        "reference": "Remove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval. Review lead-time variability; update approved reorder point and safety stock; raise replenishment exception.",
+        "scores": [
+          0.87445,
+          0.826806,
+          0.233026
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.4381690000627714,
+        "retrieved_chunk_words": 226,
+        "estimated_context_words": 226
+      },
+      {
+        "query_id": "Q14",
+        "question": "How do we improve supplier delivery recovery and OTIF reporting?",
+        "expected": [
+          "LOG-004",
+          "LOG-016"
+        ],
+        "retrieved": [
+          "LOG-016",
+          "LOG-020",
+          "LOG-004"
+        ],
+        "answer": "Define OTIF against committed receipt date and full ordered quantity; reconcile the scorecard to receiving events. [LOG-016]\nObtain signed proof of delivery; reconcile receiving confirmation and enable retry with duplicate protection. [LOG-020]\nAgree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. [LOG-004]",
+        "reference": "Agree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. Define OTIF against committed receipt date and full ordered quantity; reconcile the scorecard to receiving events.",
+        "scores": [
+          0.860415,
+          0.763429,
+          0.551206
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.366441000096529,
+        "retrieved_chunk_words": 228,
+        "estimated_context_words": 228
+      },
+      {
+        "query_id": "Q15",
+        "question": "How should a hub handle late trucks and overlapping dock appointments?",
+        "expected": [
+          "LOG-008",
+          "LOG-015"
+        ],
+        "retrieved": [
+          "LOG-008",
+          "LOG-015",
+          "LOG-001"
+        ],
+        "answer": "Add route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. [LOG-008]\nCap appointments by available dock doors; stagger arrival windows and reserve urgent capacity. [LOG-015]\nRebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning. [LOG-001]",
+        "reference": "Add route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. Cap appointments by available dock doors; stagger arrival windows and reserve urgent capacity.",
+        "scores": [
+          0.943897,
+          0.781406,
+          0.233906
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "mrr": 1.0,
+        "hit": 1.0,
+        "exact_fact_coverage": 1.0,
+        "extractive_groundedness": 1.0,
+        "citation_valid": 1.0,
+        "latency_ms": 0.41041699978450197,
+        "retrieved_chunk_words": 236,
+        "estimated_context_words": 236
+      }
+    ]
+  },
+  "tree_branches": {
+    "1": [
+      {
+        "id": "LOG-011",
+        "chunk_id": "LOG-011:0",
+        "text": "record_id: LOG-011\nshipment_id: SHP-1011\ntitle: Reefer power disconnected during dwell\ndescription: A cold-room staging alert showed a refrigerated trailer was unplugged for 25 minutes. Ambient temperature was high and the shipment remained sealed.\nroot_cause: No ownership assigned to power connection during shift change.\nresolution: Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist.\nverification: Power and logger records were reviewed by quality.\ncategory: Cold Chain\npriority: Critical\nhub: Singapore\nsupplier: Aster",
+        "category": "Cold Chain",
+        "priority": "Critical",
+        "hub": "Singapore",
+        "score": 0.3024002939029776
+      },
+      {
+        "id": "LOG-002",
+        "chunk_id": "LOG-002:0",
+        "text": "record_id: LOG-002\nshipment_id: SHP-1002\ntitle: Chilled shipment temperature excursion\ndescription: A refrigerated container carrying temperature-sensitive food recorded 9 C for 48 minutes above its specified 2–8 C transport band. The door sensor showed a prolonged opening during transfer.\nroot_cause: Unpowered transfer and open door during cross-dock handling.\nresolution: Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff.\nverification: Quality disposition was recorded and subsequent logger trace remained within the shipment specification.\ncategory: Cold Chain\npriority: Critical\nhub: Rotterdam\nsupplier: Northstar",
+        "category": "Cold Chain",
+        "priority": "Critical",
+        "hub": "Rotterdam",
+        "score": 0.20477925697337188
+      },
+      {
+        "id": "LOG-019",
+        "chunk_id": "LOG-019:0",
+        "text": "record_id: LOG-019\nshipment_id: SHP-1019\ntitle: Packaging humidity during cold-chain transfer\ndescription: Condensation formed inside outer cartons after a chilled load was transferred into a humid staging area. Product temperature remained within specification.\nroot_cause: Uncontrolled humidity and inadequate acclimatization process.\nresolution: Move cartons to controlled staging; request quality inspection and validate humidity-resistant packaging.\nverification: Quality disposition and staging conditions were documented.\ncategory: Cold Chain\npriority: Medium\nhub: Pune\nsupplier: Meridian",
+        "category": "Cold Chain",
+        "priority": "Medium",
+        "hub": "Pune",
+        "score": 0.06128019947500289
+      }
+    ],
+    "2": [
+      {
+        "id": "LOG-011",
+        "chunk_id": "LOG-011:0",
+        "text": "record_id: LOG-011\nshipment_id: SHP-1011\ntitle: Reefer power disconnected during dwell\ndescription: A cold-room staging alert showed a refrigerated trailer was unplugged for 25 minutes. Ambient temperature was high and the shipment remained sealed.\nroot_cause: No ownership assigned to power connection during shift change.\nresolution: Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist.\nverification: Power and logger records were reviewed by quality.\ncategory: Cold Chain\npriority: Critical\nhub: Singapore\nsupplier: Aster",
+        "category": "Cold Chain",
+        "priority": "Critical",
+        "hub": "Singapore",
+        "score": 0.3024002939029776
+      },
+      {
+        "id": "LOG-002",
+        "chunk_id": "LOG-002:0",
+        "text": "record_id: LOG-002\nshipment_id: SHP-1002\ntitle: Chilled shipment temperature excursion\ndescription: A refrigerated container carrying temperature-sensitive food recorded 9 C for 48 minutes above its specified 2–8 C transport band. The door sensor showed a prolonged opening during transfer.\nroot_cause: Unpowered transfer and open door during cross-dock handling.\nresolution: Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff.\nverification: Quality disposition was recorded and subsequent logger trace remained within the shipment specification.\ncategory: Cold Chain\npriority: Critical\nhub: Rotterdam\nsupplier: Northstar",
+        "category": "Cold Chain",
+        "priority": "Critical",
+        "hub": "Rotterdam",
+        "score": 0.20477925697337188
+      },
+      {
+        "id": "LOG-019",
+        "chunk_id": "LOG-019:0",
+        "text": "record_id: LOG-019\nshipment_id: SHP-1019\ntitle: Packaging humidity during cold-chain transfer\ndescription: Condensation formed inside outer cartons after a chilled load was transferred into a humid staging area. Product temperature remained within specification.\nroot_cause: Uncontrolled humidity and inadequate acclimatization process.\nresolution: Move cartons to controlled staging; request quality inspection and validate humidity-resistant packaging.\nverification: Quality disposition and staging conditions were documented.\ncategory: Cold Chain\npriority: Medium\nhub: Pune\nsupplier: Meridian",
+        "category": "Cold Chain",
+        "priority": "Medium",
+        "hub": "Pune",
+        "score": 0.06128019947500289
+      }
+    ],
+    "3": [
+      {
+        "id": "LOG-011",
+        "chunk_id": "LOG-011:0",
+        "text": "record_id: LOG-011\nshipment_id: SHP-1011\ntitle: Reefer power disconnected during dwell\ndescription: A cold-room staging alert showed a refrigerated trailer was unplugged for 25 minutes. Ambient temperature was high and the shipment remained sealed.\nroot_cause: No ownership assigned to power connection during shift change.\nresolution: Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist.\nverification: Power and logger records were reviewed by quality.\ncategory: Cold Chain\npriority: Critical\nhub: Singapore\nsupplier: Aster",
+        "category": "Cold Chain",
+        "priority": "Critical",
+        "hub": "Singapore",
+        "score": 0.3024002939029776
+      },
+      {
+        "id": "LOG-002",
+        "chunk_id": "LOG-002:0",
+        "text": "record_id: LOG-002\nshipment_id: SHP-1002\ntitle: Chilled shipment temperature excursion\ndescription: A refrigerated container carrying temperature-sensitive food recorded 9 C for 48 minutes above its specified 2–8 C transport band. The door sensor showed a prolonged opening during transfer.\nroot_cause: Unpowered transfer and open door during cross-dock handling.\nresolution: Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff.\nverification: Quality disposition was recorded and subsequent logger trace remained within the shipment specification.\ncategory: Cold Chain\npriority: Critical\nhub: Rotterdam\nsupplier: Northstar",
+        "category": "Cold Chain",
+        "priority": "Critical",
+        "hub": "Rotterdam",
+        "score": 0.20477925697337188
+      },
+      {
+        "id": "LOG-019",
+        "chunk_id": "LOG-019:0",
+        "text": "record_id: LOG-019\nshipment_id: SHP-1019\ntitle: Packaging humidity during cold-chain transfer\ndescription: Condensation formed inside outer cartons after a chilled load was transferred into a humid staging area. Product temperature remained within specification.\nroot_cause: Uncontrolled humidity and inadequate acclimatization process.\nresolution: Move cartons to controlled staging; request quality inspection and validate humidity-resistant packaging.\nverification: Quality disposition and staging conditions were documented.\ncategory: Cold Chain\npriority: Medium\nhub: Pune\nsupplier: Meridian",
+        "category": "Cold Chain",
+        "priority": "Medium",
+        "hub": "Pune",
+        "score": 0.06128019947500289
+      }
+    ]
+  },
+  "summary_note": "Exhaustive corpus baseline evaluated at k=20; not comparable to k=3 precision. Offline category tree is not a LlamaIndex generated summary tree."
+}

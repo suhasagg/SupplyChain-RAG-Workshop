@@ -1,0 +1,27 @@
+test_agent_budget (test_workshop.WorkshopTests.test_agent_budget) ... ok
+test_agent_memory_isolation (test_workshop.WorkshopTests.test_agent_memory_isolation) ... ok
+test_agent_tool_sequence (test_workshop.WorkshopTests.test_agent_tool_sequence) ... ok
+test_catalog_size_and_ids (test_workshop.WorkshopTests.test_catalog_size_and_ids) ... ok
+test_chunks_make_progress (test_workshop.WorkshopTests.test_chunks_make_progress) ... ok
+test_citation_exact (test_workshop.WorkshopTests.test_citation_exact) ... ok
+test_gate (test_workshop.WorkshopTests.test_gate) ... ok
+test_hard_negative_scope (test_workshop.WorkshopTests.test_hard_negative_scope) ... expected failure
+test_invalid_id (test_workshop.WorkshopTests.test_invalid_id) ... ok
+test_invalid_overlap (test_workshop.WorkshopTests.test_invalid_overlap) ... ok
+test_json_persistence (test_workshop.WorkshopTests.test_json_persistence) ... ok
+test_lookup_exact (test_workshop.WorkshopTests.test_lookup_exact) ... ok
+test_metadata_filter (test_workshop.WorkshopTests.test_metadata_filter) ... ok
+test_metrics (test_workshop.WorkshopTests.test_metrics) ... ok
+test_out_of_domain_abstention (test_workshop.WorkshopTests.test_out_of_domain_abstention) ... ok
+test_positive_recall (test_workshop.WorkshopTests.test_positive_recall) ... ok
+test_query_labels_valid (test_workshop.WorkshopTests.test_query_labels_valid) ... ok
+test_rrf_scale (test_workshop.WorkshopTests.test_rrf_scale) ... ok
+test_statistics (test_workshop.WorkshopTests.test_statistics) ... ok
+test_tree_branch_bound (test_workshop.WorkshopTests.test_tree_branch_bound) ... ok
+test_unique_parent_retrieval (test_workshop.WorkshopTests.test_unique_parent_retrieval) ... ok
+test_vector_retrieval (test_workshop.WorkshopTests.test_vector_retrieval) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.101s
+
+OK (expected failures=1)

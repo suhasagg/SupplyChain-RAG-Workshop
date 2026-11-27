@@ -1,0 +1,318 @@
+{
+  "1_query": [
+    {
+      "id": "LOG-011",
+      "chunk_id": "LOG-011:0",
+      "text": "record_id: LOG-011\nshipment_id: SHP-1011\ntitle: Reefer power disconnected during dwell\ndescription: A cold-room staging alert showed a refrigerated trailer was unplugged for 25 minutes. Ambient temperature was high and the shipment remained sealed.\nroot_cause: No ownership assigned to power connection during shift change.\nresolution: Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist.\nverification: Power and logger records were reviewed by quality.\ncategory: Cold Chain\npriority: Critical\nhub: Singapore\nsupplier: Aster",
+      "category": "Cold Chain",
+      "priority": "Critical",
+      "hub": "Singapore",
+      "score": 0.29673658238817785
+    },
+    {
+      "id": "LOG-002",
+      "chunk_id": "LOG-002:0",
+      "text": "record_id: LOG-002\nshipment_id: SHP-1002\ntitle: Chilled shipment temperature excursion\ndescription: A refrigerated container carrying temperature-sensitive food recorded 9 C for 48 minutes above its specified 2–8 C transport band. The door sensor showed a prolonged opening during transfer.\nroot_cause: Unpowered transfer and open door during cross-dock handling.\nresolution: Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff.\nverification: Quality disposition was recorded and subsequent logger trace remained within the shipment specification.\ncategory: Cold Chain\npriority: Critical\nhub: Rotterdam\nsupplier: Northstar",
+      "category": "Cold Chain",
+      "priority": "Critical",
+      "hub": "Rotterdam",
+      "score": 0.030211069555698102
+    }
+  ],
+  "2_k": {
+    "1": [
+      {
+        "id": "LOG-011",
+        "chunk_id": "LOG-011:0",
+        "text": "record_id: LOG-011\nshipment_id: SHP-1011\ntitle: Reefer power disconnected during dwell\ndescription: A cold-room staging alert showed a refrigerated trailer was unplugged for 25 minutes. Ambient temperature was high and the shipment remained sealed.\nroot_cause: No ownership assigned to power connection during shift change.\nresolution: Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist.\nverification: Power and logger records were reviewed by quality.\ncategory: Cold Chain\npriority: Critical\nhub: Singapore\nsupplier: Aster",
+        "category": "Cold Chain",
+        "priority": "Critical",
+        "hub": "Singapore",
+        "score": 0.29673658238817785
+      }
+    ],
+    "3": [
+      {
+        "id": "LOG-011",
+        "chunk_id": "LOG-011:0",
+        "text": "record_id: LOG-011\nshipment_id: SHP-1011\ntitle: Reefer power disconnected during dwell\ndescription: A cold-room staging alert showed a refrigerated trailer was unplugged for 25 minutes. Ambient temperature was high and the shipment remained sealed.\nroot_cause: No ownership assigned to power connection during shift change.\nresolution: Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist.\nverification: Power and logger records were reviewed by quality.\ncategory: Cold Chain\npriority: Critical\nhub: Singapore\nsupplier: Aster",
+        "category": "Cold Chain",
+        "priority": "Critical",
+        "hub": "Singapore",
+        "score": 0.29673658238817785
+      },
+      {
+        "id": "LOG-002",
+        "chunk_id": "LOG-002:0",
+        "text": "record_id: LOG-002\nshipment_id: SHP-1002\ntitle: Chilled shipment temperature excursion\ndescription: A refrigerated container carrying temperature-sensitive food recorded 9 C for 48 minutes above its specified 2–8 C transport band. The door sensor showed a prolonged opening during transfer.\nroot_cause: Unpowered transfer and open door during cross-dock handling.\nresolution: Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff.\nverification: Quality disposition was recorded and subsequent logger trace remained within the shipment specification.\ncategory: Cold Chain\npriority: Critical\nhub: Rotterdam\nsupplier: Northstar",
+        "category": "Cold Chain",
+        "priority": "Critical",
+        "hub": "Rotterdam",
+        "score": 0.030211069555698102
+      }
+    ],
+    "5": [
+      {
+        "id": "LOG-011",
+        "chunk_id": "LOG-011:0",
+        "text": "record_id: LOG-011\nshipment_id: SHP-1011\ntitle: Reefer power disconnected during dwell\ndescription: A cold-room staging alert showed a refrigerated trailer was unplugged for 25 minutes. Ambient temperature was high and the shipment remained sealed.\nroot_cause: No ownership assigned to power connection during shift change.\nresolution: Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist.\nverification: Power and logger records were reviewed by quality.\ncategory: Cold Chain\npriority: Critical\nhub: Singapore\nsupplier: Aster",
+        "category": "Cold Chain",
+        "priority": "Critical",
+        "hub": "Singapore",
+        "score": 0.29673658238817785
+      },
+      {
+        "id": "LOG-002",
+        "chunk_id": "LOG-002:0",
+        "text": "record_id: LOG-002\nshipment_id: SHP-1002\ntitle: Chilled shipment temperature excursion\ndescription: A refrigerated container carrying temperature-sensitive food recorded 9 C for 48 minutes above its specified 2–8 C transport band. The door sensor showed a prolonged opening during transfer.\nroot_cause: Unpowered transfer and open door during cross-dock handling.\nresolution: Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff.\nverification: Quality disposition was recorded and subsequent logger trace remained within the shipment specification.\ncategory: Cold Chain\npriority: Critical\nhub: Rotterdam\nsupplier: Northstar",
+        "category": "Cold Chain",
+        "priority": "Critical",
+        "hub": "Rotterdam",
+        "score": 0.030211069555698102
+      }
+    ]
+  },
+  "3_branch": [
+    {
+      "branch_factor": 1,
+      "categories": [
+        "Cold Chain"
+      ],
+      "hits": [
+        {
+          "id": "LOG-011",
+          "chunk_id": "LOG-011:0",
+          "text": "record_id: LOG-011\nshipment_id: SHP-1011\ntitle: Reefer power disconnected during dwell\ndescription: A cold-room staging alert showed a refrigerated trailer was unplugged for 25 minutes. Ambient temperature was high and the shipment remained sealed.\nroot_cause: No ownership assigned to power connection during shift change.\nresolution: Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist.\nverification: Power and logger records were reviewed by quality.\ncategory: Cold Chain\npriority: Critical\nhub: Singapore\nsupplier: Aster",
+          "category": "Cold Chain",
+          "priority": "Critical",
+          "hub": "Singapore",
+          "score": 0.29673658238817785
+        },
+        {
+          "id": "LOG-002",
+          "chunk_id": "LOG-002:0",
+          "text": "record_id: LOG-002\nshipment_id: SHP-1002\ntitle: Chilled shipment temperature excursion\ndescription: A refrigerated container carrying temperature-sensitive food recorded 9 C for 48 minutes above its specified 2–8 C transport band. The door sensor showed a prolonged opening during transfer.\nroot_cause: Unpowered transfer and open door during cross-dock handling.\nresolution: Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff.\nverification: Quality disposition was recorded and subsequent logger trace remained within the shipment specification.\ncategory: Cold Chain\npriority: Critical\nhub: Rotterdam\nsupplier: Northstar",
+          "category": "Cold Chain",
+          "priority": "Critical",
+          "hub": "Rotterdam",
+          "score": 0.030211069555698102
+        }
+      ]
+    },
+    {
+      "branch_factor": 2,
+      "categories": [
+        "Cold Chain"
+      ],
+      "hits": [
+        {
+          "id": "LOG-011",
+          "chunk_id": "LOG-011:0",
+          "text": "record_id: LOG-011\nshipment_id: SHP-1011\ntitle: Reefer power disconnected during dwell\ndescription: A cold-room staging alert showed a refrigerated trailer was unplugged for 25 minutes. Ambient temperature was high and the shipment remained sealed.\nroot_cause: No ownership assigned to power connection during shift change.\nresolution: Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist.\nverification: Power and logger records were reviewed by quality.\ncategory: Cold Chain\npriority: Critical\nhub: Singapore\nsupplier: Aster",
+          "category": "Cold Chain",
+          "priority": "Critical",
+          "hub": "Singapore",
+          "score": 0.29673658238817785
+        },
+        {
+          "id": "LOG-002",
+          "chunk_id": "LOG-002:0",
+          "text": "record_id: LOG-002\nshipment_id: SHP-1002\ntitle: Chilled shipment temperature excursion\ndescription: A refrigerated container carrying temperature-sensitive food recorded 9 C for 48 minutes above its specified 2–8 C transport band. The door sensor showed a prolonged opening during transfer.\nroot_cause: Unpowered transfer and open door during cross-dock handling.\nresolution: Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff.\nverification: Quality disposition was recorded and subsequent logger trace remained within the shipment specification.\ncategory: Cold Chain\npriority: Critical\nhub: Rotterdam\nsupplier: Northstar",
+          "category": "Cold Chain",
+          "priority": "Critical",
+          "hub": "Rotterdam",
+          "score": 0.030211069555698102
+        }
+      ]
+    },
+    {
+      "branch_factor": 3,
+      "categories": [
+        "Cold Chain"
+      ],
+      "hits": [
+        {
+          "id": "LOG-011",
+          "chunk_id": "LOG-011:0",
+          "text": "record_id: LOG-011\nshipment_id: SHP-1011\ntitle: Reefer power disconnected during dwell\ndescription: A cold-room staging alert showed a refrigerated trailer was unplugged for 25 minutes. Ambient temperature was high and the shipment remained sealed.\nroot_cause: No ownership assigned to power connection during shift change.\nresolution: Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist.\nverification: Power and logger records were reviewed by quality.\ncategory: Cold Chain\npriority: Critical\nhub: Singapore\nsupplier: Aster",
+          "category": "Cold Chain",
+          "priority": "Critical",
+          "hub": "Singapore",
+          "score": 0.29673658238817785
+        },
+        {
+          "id": "LOG-002",
+          "chunk_id": "LOG-002:0",
+          "text": "record_id: LOG-002\nshipment_id: SHP-1002\ntitle: Chilled shipment temperature excursion\ndescription: A refrigerated container carrying temperature-sensitive food recorded 9 C for 48 minutes above its specified 2–8 C transport band. The door sensor showed a prolonged opening during transfer.\nroot_cause: Unpowered transfer and open door during cross-dock handling.\nresolution: Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff.\nverification: Quality disposition was recorded and subsequent logger trace remained within the shipment specification.\ncategory: Cold Chain\npriority: Critical\nhub: Rotterdam\nsupplier: Northstar",
+          "category": "Cold Chain",
+          "priority": "Critical",
+          "hub": "Rotterdam",
+          "score": 0.030211069555698102
+        }
+      ]
+    }
+  ],
+  "4_keyword": [
+    {
+      "id": "LOG-002",
+      "chunk_id": "LOG-002:0",
+      "text": "record_id: LOG-002\nshipment_id: SHP-1002\ntitle: Chilled shipment temperature excursion\ndescription: A refrigerated container carrying temperature-sensitive food recorded 9 C for 48 minutes above its specified 2–8 C transport band. The door sensor showed a prolonged opening during transfer.\nroot_cause: Unpowered transfer and open door during cross-dock handling.\nresolution: Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff.\nverification: Quality disposition was recorded and subsequent logger trace remained within the shipment specification.\ncategory: Cold Chain\npriority: Critical\nhub: Rotterdam\nsupplier: Northstar",
+      "category": "Cold Chain",
+      "priority": "Critical",
+      "hub": "Rotterdam",
+      "score": 1.0
+    },
+    {
+      "id": "LOG-011",
+      "chunk_id": "LOG-011:0",
+      "text": "record_id: LOG-011\nshipment_id: SHP-1011\ntitle: Reefer power disconnected during dwell\ndescription: A cold-room staging alert showed a refrigerated trailer was unplugged for 25 minutes. Ambient temperature was high and the shipment remained sealed.\nroot_cause: No ownership assigned to power connection during shift change.\nresolution: Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist.\nverification: Power and logger records were reviewed by quality.\ncategory: Cold Chain\npriority: Critical\nhub: Singapore\nsupplier: Aster",
+      "category": "Cold Chain",
+      "priority": "Critical",
+      "hub": "Singapore",
+      "score": 0.75
+    },
+    {
+      "id": "LOG-019",
+      "chunk_id": "LOG-019:0",
+      "text": "record_id: LOG-019\nshipment_id: SHP-1019\ntitle: Packaging humidity during cold-chain transfer\ndescription: Condensation formed inside outer cartons after a chilled load was transferred into a humid staging area. Product temperature remained within specification.\nroot_cause: Uncontrolled humidity and inadequate acclimatization process.\nresolution: Move cartons to controlled staging; request quality inspection and validate humidity-resistant packaging.\nverification: Quality disposition and staging conditions were documented.\ncategory: Cold Chain\npriority: Medium\nhub: Pune\nsupplier: Meridian",
+      "category": "Cold Chain",
+      "priority": "Medium",
+      "hub": "Pune",
+      "score": 0.75
+    }
+  ],
+  "5_compare": {
+    "vector": {
+      "method": "vector",
+      "k": 3,
+      "precision": 0.4444444444444444,
+      "recall": 1.0,
+      "f1": 0.6,
+      "mrr": 1.0,
+      "hit": 1.0,
+      "exact_fact_coverage": 1.0,
+      "extractive_groundedness": 1.0,
+      "citation_valid": 1.0,
+      "latency_ms": 0.3206237999620498,
+      "estimated_context_words": 169.33333333333334,
+      "retrieved_chunk_words": 169.33333333333334
+    },
+    "summary": {
+      "method": "summary",
+      "k": 20,
+      "precision": 0.06666666666666667,
+      "recall": 1.0,
+      "f1": 0.1240981240981241,
+      "mrr": 0.27645502645502645,
+      "hit": 1.0,
+      "exact_fact_coverage": 1.0,
+      "extractive_groundedness": 1.0,
+      "citation_valid": 1.0,
+      "latency_ms": 0.4962007333839817,
+      "estimated_context_words": 1536.0,
+      "retrieved_chunk_words": 1536.0
+    },
+    "tree": {
+      "method": "tree",
+      "k": 3,
+      "precision": 0.4444444444444444,
+      "recall": 1.0,
+      "f1": 0.6,
+      "mrr": 1.0,
+      "hit": 1.0,
+      "exact_fact_coverage": 1.0,
+      "extractive_groundedness": 1.0,
+      "citation_valid": 1.0,
+      "latency_ms": 0.34345679996476974,
+      "estimated_context_words": 169.33333333333334,
+      "retrieved_chunk_words": 169.33333333333334
+    },
+    "keyword": {
+      "method": "keyword",
+      "k": 3,
+      "precision": 0.4444444444444444,
+      "recall": 1.0,
+      "f1": 0.6,
+      "mrr": 1.0,
+      "hit": 1.0,
+      "exact_fact_coverage": 1.0,
+      "extractive_groundedness": 1.0,
+      "citation_valid": 1.0,
+      "latency_ms": 3.5013432666043323,
+      "estimated_context_words": 234.73333333333332,
+      "retrieved_chunk_words": 234.73333333333332
+    },
+    "hybrid": {
+      "method": "hybrid",
+      "k": 3,
+      "precision": 0.4444444444444444,
+      "recall": 1.0,
+      "f1": 0.6,
+      "mrr": 1.0,
+      "hit": 1.0,
+      "exact_fact_coverage": 1.0,
+      "extractive_groundedness": 1.0,
+      "citation_valid": 1.0,
+      "latency_ms": 3.8527513999421594,
+      "estimated_context_words": 231.33333333333334,
+      "retrieved_chunk_words": 231.33333333333334
+    },
+    "latent": {
+      "method": "latent",
+      "k": 3,
+      "precision": 0.4444444444444444,
+      "recall": 1.0,
+      "f1": 0.6,
+      "mrr": 1.0,
+      "hit": 1.0,
+      "exact_fact_coverage": 1.0,
+      "extractive_groundedness": 1.0,
+      "citation_valid": 1.0,
+      "latency_ms": 0.4252370666714948,
+      "estimated_context_words": 231.53333333333333,
+      "retrieved_chunk_words": 231.53333333333333
+    }
+  },
+  "7_metadata": [
+    {
+      "id": "LOG-011",
+      "chunk_id": "LOG-011:0",
+      "text": "record_id: LOG-011\nshipment_id: SHP-1011\ntitle: Reefer power disconnected during dwell\ndescription: A cold-room staging alert showed a refrigerated trailer was unplugged for 25 minutes. Ambient temperature was high and the shipment remained sealed.\nroot_cause: No ownership assigned to power connection during shift change.\nresolution: Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist.\nverification: Power and logger records were reviewed by quality.\ncategory: Cold Chain\npriority: Critical\nhub: Singapore\nsupplier: Aster",
+      "category": "Cold Chain",
+      "priority": "Critical",
+      "hub": "Singapore",
+      "score": 0.29673658238817785
+    },
+    {
+      "id": "LOG-002",
+      "chunk_id": "LOG-002:0",
+      "text": "record_id: LOG-002\nshipment_id: SHP-1002\ntitle: Chilled shipment temperature excursion\ndescription: A refrigerated container carrying temperature-sensitive food recorded 9 C for 48 minutes above its specified 2–8 C transport band. The door sensor showed a prolonged opening during transfer.\nroot_cause: Unpowered transfer and open door during cross-dock handling.\nresolution: Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff.\nverification: Quality disposition was recorded and subsequent logger trace remained within the shipment specification.\ncategory: Cold Chain\npriority: Critical\nhub: Rotterdam\nsupplier: Northstar",
+      "category": "Cold Chain",
+      "priority": "Critical",
+      "hub": "Rotterdam",
+      "score": 0.030211069555698102
+    }
+  ],
+  "bonus_hybrid": [
+    {
+      "id": "LOG-011",
+      "chunk_id": "LOG-011:0",
+      "text": "record_id: LOG-011\nshipment_id: SHP-1011\ntitle: Reefer power disconnected during dwell\ndescription: A cold-room staging alert showed a refrigerated trailer was unplugged for 25 minutes. Ambient temperature was high and the shipment remained sealed.\nroot_cause: No ownership assigned to power connection during shift change.\nresolution: Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist.\nverification: Power and logger records were reviewed by quality.\ncategory: Cold Chain\npriority: Critical\nhub: Singapore\nsupplier: Aster",
+      "category": "Cold Chain",
+      "priority": "Critical",
+      "hub": "Singapore",
+      "score": 0.03278688524590164
+    },
+    {
+      "id": "LOG-002",
+      "chunk_id": "LOG-002:0",
+      "text": "record_id: LOG-002\nshipment_id: SHP-1002\ntitle: Chilled shipment temperature excursion\ndescription: A refrigerated container carrying temperature-sensitive food recorded 9 C for 48 minutes above its specified 2–8 C transport band. The door sensor showed a prolonged opening during transfer.\nroot_cause: Unpowered transfer and open door during cross-dock handling.\nresolution: Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff.\nverification: Quality disposition was recorded and subsequent logger trace remained within the shipment specification.\ncategory: Cold Chain\npriority: Critical\nhub: Rotterdam\nsupplier: Northstar",
+      "category": "Cold Chain",
+      "priority": "Critical",
+      "hub": "Rotterdam",
+      "score": 0.03225806451612903
+    }
+  ],
+  "6_reload": true,
+  "8_offline_build_ms": 8.804997999959596
+}

@@ -1,0 +1,192 @@
+[
+  {
+    "query_id": "Q01",
+    "question": "What should planning do when a container misses its ocean vessel cutoff?",
+    "relevant_record_ids": [
+      "LOG-001"
+    ],
+    "category": "Transport",
+    "reference_answer": "Rebook on the next sailing; require gate-in 24 hours before cutoff and send revised ETA to planning.",
+    "expected_facts": [
+      "rebook on the next sailing"
+    ]
+  },
+  {
+    "query_id": "Q02",
+    "question": "A refrigerated food shipment went above the temperature limit and its door was open; what next?",
+    "relevant_record_ids": [
+      "LOG-002"
+    ],
+    "category": "Cold Chain",
+    "reference_answer": "Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff.",
+    "expected_facts": [
+      "quarantine the affected lot"
+    ]
+  },
+  {
+    "query_id": "Q03",
+    "question": "How do we resolve a physical count discrepancy from queued mobile picks?",
+    "relevant_record_ids": [
+      "LOG-003"
+    ],
+    "category": "Inventory",
+    "reference_answer": "Reconcile queued scans; recount the bin with two operators and post an approved inventory adjustment.",
+    "expected_facts": [
+      "reconcile queued scans"
+    ]
+  },
+  {
+    "query_id": "Q04",
+    "question": "A vendor missed its quantity commitment because a press failed. What recovery is documented?",
+    "relevant_record_ids": [
+      "LOG-004"
+    ],
+    "category": "Supplier",
+    "reference_answer": "Agree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly.",
+    "expected_facts": [
+      "agree a capacity recovery plan"
+    ]
+  },
+  {
+    "query_id": "Q05",
+    "question": "The import broker reports different tariff codes on invoice and entry. How should it be resolved?",
+    "relevant_record_ids": [
+      "LOG-005"
+    ],
+    "category": "Customs",
+    "reference_answer": "Ask the licensed broker to verify the correct classification; align invoice and declaration before resubmission.",
+    "expected_facts": [
+      "ask the licensed broker to verify the correct classification"
+    ]
+  },
+  {
+    "query_id": "Q06",
+    "question": "What should we do about crushed cartons caused by stacking?",
+    "relevant_record_ids": [
+      "LOG-006"
+    ],
+    "category": "Warehouse",
+    "reference_answer": "Segregate damaged cartons; inspect contents; add no-stack handling labels and verify carrier loading plan.",
+    "expected_facts": [
+      "segregate damaged cartons"
+    ]
+  },
+  {
+    "query_id": "Q07",
+    "question": "How do we correct demand forecast bias after a promotion?",
+    "relevant_record_ids": [
+      "LOG-007"
+    ],
+    "category": "Inventory",
+    "reference_answer": "Remove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval.",
+    "expected_facts": [
+      "remove stale promotion assumptions"
+    ]
+  },
+  {
+    "query_id": "Q08",
+    "question": "A truck missed its dock appointment due to traffic. What is the response?",
+    "relevant_record_ids": [
+      "LOG-008"
+    ],
+    "category": "Transport",
+    "reference_answer": "Add route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips.",
+    "expected_facts": [
+      "add route-specific transit buffer"
+    ]
+  },
+  {
+    "query_id": "Q09",
+    "question": "How can warehouse prevent picking the wrong look-alike variant?",
+    "relevant_record_ids": [
+      "LOG-009"
+    ],
+    "category": "Warehouse",
+    "reference_answer": "Enforce item barcode verification; separate look-alike SKUs and conduct targeted picker training.",
+    "expected_facts": [
+      "enforce item barcode verification"
+    ]
+  },
+  {
+    "query_id": "Q10",
+    "question": "What should happen if an alloy shipment has no material certificate?",
+    "relevant_record_ids": [
+      "LOG-010"
+    ],
+    "category": "Supplier",
+    "reference_answer": "Hold the batch; request the traceable material certificate and require document validation before goods receipt release.",
+    "expected_facts": [
+      "hold the batch"
+    ]
+  },
+  {
+    "query_id": "Q11",
+    "question": "What controls address temperature excursions and reefer power interruption during handoff?",
+    "relevant_record_ids": [
+      "LOG-002",
+      "LOG-011"
+    ],
+    "category": "Cold Chain",
+    "reference_answer": "Quarantine the affected lot; have quality review the temperature logger before release; use powered staging at handoff. Reconnect approved shore power; quarantine if logger exceeds specification and assign a signed power handover checklist.",
+    "expected_facts": [
+      "quarantine the affected lot",
+      "reconnect approved shore power"
+    ]
+  },
+  {
+    "query_id": "Q12",
+    "question": "What documentation is needed when tariff classification and packing list are both incorrect?",
+    "relevant_record_ids": [
+      "LOG-005",
+      "LOG-012"
+    ],
+    "category": "Customs",
+    "reference_answer": "Ask the licensed broker to verify the correct classification; align invoice and declaration before resubmission. Generate a complete packing list; validate carton counts and weights with shipping records before broker submission.",
+    "expected_facts": [
+      "ask the licensed broker to verify the correct classification",
+      "generate a complete packing list"
+    ]
+  },
+  {
+    "query_id": "Q13",
+    "question": "How can we manage low stock from lead-time increases and forecast bias?",
+    "relevant_record_ids": [
+      "LOG-007",
+      "LOG-013"
+    ],
+    "category": "Inventory",
+    "reference_answer": "Remove stale promotion assumptions; monitor forecast bias and adjust replenishment parameters through planning approval. Review lead-time variability; update approved reorder point and safety stock; raise replenishment exception.",
+    "expected_facts": [
+      "remove stale promotion assumptions",
+      "review lead-time variability"
+    ]
+  },
+  {
+    "query_id": "Q14",
+    "question": "How do we improve supplier delivery recovery and OTIF reporting?",
+    "relevant_record_ids": [
+      "LOG-004",
+      "LOG-016"
+    ],
+    "category": "Supplier",
+    "reference_answer": "Agree a capacity recovery plan; qualify an alternate supplier and review on-time-in-full performance weekly. Define OTIF against committed receipt date and full ordered quantity; reconcile the scorecard to receiving events.",
+    "expected_facts": [
+      "agree a capacity recovery plan",
+      "define otif against committed receipt date and full ordered quantity"
+    ]
+  },
+  {
+    "query_id": "Q15",
+    "question": "How should a hub handle late trucks and overlapping dock appointments?",
+    "relevant_record_ids": [
+      "LOG-008",
+      "LOG-015"
+    ],
+    "category": "Warehouse",
+    "reference_answer": "Add route-specific transit buffer; require GPS milestone updates and rebook dock appointments when ETA slips. Cap appointments by available dock doors; stagger arrival windows and reserve urgent capacity.",
+    "expected_facts": [
+      "add route-specific transit buffer",
+      "cap appointments by available dock doors"
+    ]
+  }
+]
