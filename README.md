@@ -289,3 +289,83 @@ The packaged offline baseline evaluated 15 positive queries over 20 synthetic re
 Read [the analysis report](analysis/REPORT.md) and each module's notes for measured rows, evidence, configuration details and failure interpretation. Optional OpenAI generation, LlamaIndex indexing, Chroma/FAISS, semantic judging and live function calling were not runtime-tested. The offline regression gate is not a production release gate.
 
 **Regression verification:** all six offline demos and six solution scripts completed; 21 tests passed and one expected failure was recorded (22 tests total). See [test results](analysis/test_results.txt). The included GitHub Actions workflow is provided for offline regression runs but was not executed on GitHub.
+
+## Amazon / AWS engineering — repository-specific visual gallery
+
+**Amazon fulfillment and AWS logistics knowledge assistant.** Reuse six-part workshop, synthetic shipment precedents, exact tools, retrieval evaluation and bounded agent loop. Do not imply access to Amazon fulfillment internal data.
+
+Independent adaptation designs; no internal Amazon architecture, live access, deployment or measured outcomes claimed. Verify region, IAM and API compatibility before implementation.
+
+### 01. Fulfillment knowledge corpus
+
+![SupplyChain-RAG-Workshop: Fulfillment knowledge corpus](docs/graphics/amazon-aws/01-fulfillment-knowledge-corpus.svg)
+
+**Concept and step-by-step workflow:** Normalize fictional warehouse/shipment records, preserve record IDs, retrieve comparable incident precedents with response and verification evidence.
+
+**Diagram reading guide:** Synthetic shipment record → Root cause and response → Evidence chunk → Vector index → Cited precedent. Arrows describe processing order; parallel tasks and alternatives follow the workflow explanation.
+
+**How to adapt the current repository:** Retain current workshop chunks and index; add optional Bedrock embeddings or Knowledge Bases adapter for same synthetic corpus.
+
+**Expected outputs, failure handling and validation:** Test exact shipment identifiers and unsupported claims; no real shipment lookup.
+
+### 02. Warehouse dependency reasoning
+
+![SupplyChain-RAG-Workshop: Warehouse dependency reasoning](docs/graphics/amazon-aws/02-warehouse-dependency-reasoning.svg)
+
+**Concept and step-by-step workflow:** Connect synthetic stock, shipment and exception records by explicit keys; retrieve related causes and responses rather than invent operational links.
+
+**Diagram reading guide:** Order reference → Inventory node → Shipment route → Exception record → Evidence path. Arrows describe processing order; parallel tasks and alternatives follow the workflow explanation.
+
+**How to adapt the current repository:** Add optional typed graph projection and Neptune Analytics exercise while keeping original RAG workshop intact.
+
+**Expected outputs, failure handling and validation:** Unknown relation stays unknown; no access to Amazon internal warehouse topology.
+
+### 03. Exact tool versus semantic lookup
+
+![SupplyChain-RAG-Workshop: Exact tool versus semantic lookup](docs/graphics/amazon-aws/03-exact-tool-versus-semantic-lookup.svg)
+
+**Concept and step-by-step workflow:** Route exact shipment ID to deterministic lookup, policy question to semantic retrieval; combine only relevant verified results.
+
+**Diagram reading guide:** User query → Identify exact ID or semantic issue → Shipment tool or RAG → Validate evidence → Answer. Arrows describe processing order; parallel tasks and alternatives follow the workflow explanation.
+
+**How to adapt the current repository:** Reuse existing tool-using agent exercise; expose fictional read tools through optional AgentCore Gateway mock.
+
+**Expected outputs, failure handling and validation:** Missing shipment returns not found; no real operational action.
+
+### 04. Supplier disruption scenario
+
+![SupplyChain-RAG-Workshop: Supplier disruption scenario](docs/graphics/amazon-aws/04-supplier-disruption-scenario.svg)
+
+**Concept and step-by-step workflow:** Retrieve precedents, check cold-chain and customs constraints and explain uncertainty; human review remains required for changes.
+
+**Diagram reading guide:** Fictional exception → Retrieve similar records → Filter by handling constraint → Compare documented responses → Review recommendation. Arrows describe processing order; parallel tasks and alternatives follow the workflow explanation.
+
+**How to adapt the current repository:** Reuse metadata filtering and source evidence; add hypothetical Amazon-style logistics vocabulary without importing private data.
+
+**Expected outputs, failure handling and validation:** No shipment reroute or promised recovery; conflicting precedents are disclosed.
+
+### 05. Event-driven ingestion extension
+
+![SupplyChain-RAG-Workshop: Event-driven ingestion extension](docs/graphics/amazon-aws/05-event-driven-ingestion-extension.svg)
+
+**Concept and step-by-step workflow:** Stage event with stable record ID, process idempotently, validate schema and update versioned index; retain original source.
+
+**Diagram reading guide:** Synthetic shipment event → S3 staging → SQS processing → Validated document revision → Index update. Arrows describe processing order; parallel tasks and alternatives follow the workflow explanation.
+
+**How to adapt the current repository:** Add optional AWS event-driven lab using S3/SQS and worker; keep workshop runnable locally and use synthetic data only.
+
+**Expected outputs, failure handling and validation:** Duplicate events and failed extraction cannot silently corrupt index.
+
+### 06. Logistics RAG evaluation
+
+![SupplyChain-RAG-Workshop: Logistics RAG evaluation](docs/graphics/amazon-aws/06-logistics-rag-evaluation.svg)
+
+**Concept and step-by-step workflow:** Evaluate retrieval and answer grounding independently with labeled synthetic exceptions; inspect exact tool calls and refusals.
+
+**Diagram reading guide:** Golden questions → Record recall → Citation precision → Tool route accuracy → Workshop report. Arrows describe processing order; parallel tasks and alternatives follow the workflow explanation.
+
+**How to adapt the current repository:** Extend workshop evaluation exercises with mock Bedrock retrieval and CloudWatch trace export as optional demonstration.
+
+**Expected outputs, failure handling and validation:** No measured Amazon fulfillment benchmark or live data integration.
+
+References: [Bedrock Knowledge Bases](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html) · [Neptune Analytics](https://docs.aws.amazon.com/neptune-analytics/latest/userguide/what-is-neptune-analytics.html) · [AgentCore](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/).
